@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-09T07:52:34+00:00",
+  "generated_utc": "2026-12-09T12:52:12+00:00",
   "price": {
     "status": "ok",
     "source": "Vantage MT5 XAUUSD",
-    "bid": 3772.19,
-    "ask": 3772.4,
-    "mid": 3772.295,
+    "bid": 3777.7,
+    "ask": 3777.91,
+    "mid": 3777.805,
     "spread": 0.21,
-    "quote_server_time": "2026-12-09 09:52:25.069",
-    "quote_utc": "2026-12-09T07:52:25.069+00:00",
-    "quote_london": "2026-12-09 07:52:25",
+    "quote_server_time": "2026-12-09 14:52:05.172",
+    "quote_utc": "2026-12-09T12:52:05.172+00:00",
+    "quote_london": "2026-12-09 12:52:05",
     "server_offset_h": 2,
     "server_offset_source": "empirical weekly offset from the M5 daily break (UTC+2 on EST, UTC+3 on EDT)",
     "live_clock_offset_h": 2.0,
-    "read_at_utc": "2026-12-09T07:52:25+00:00",
-    "quote_age_at_read_s": -0.0,
+    "read_at_utc": "2026-12-09T12:52:05+00:00",
+    "quote_age_at_read_s": -0.2,
     "stale_after_minutes": 15,
     "usage": "Use mid as the gold price. Its age = brief time - quote_utc; if over 15 minutes, state the age. Fall back to a web spot price only if this file is stale (generated_utc more than 60 minutes old, or quote_utc more than 60 minutes old on a weekday market session) or the run failed (file missing or unreadable), and say which source the brief used."
   },
@@ -34,12 +34,12 @@
     "digits": 2,
     "symbol_path": "Gold\\XAUUSD",
     "live_clock": {
-      "tick_server_epoch": 1796809943,
-      "local_utc_epoch": 1796802742
+      "tick_server_epoch": 1796827922,
+      "local_utc_epoch": 1796820722
     },
-    "m5_bars": 563091,
+    "m5_bars": 563151,
     "m5_first": "2019-01-02 01:00:00",
-    "m5_last": "2026-12-09 09:50:00",
+    "m5_last": "2026-12-09 14:50:00",
     "d1_bars": 3082,
     "d1_first": "2015-01-02 00:00:00",
     "d1_last": "2026-12-09 00:00:00",
@@ -50,9 +50,9 @@
         "last": "2026-12-09 00:00:00"
       },
       "USDJPY": {
-        "bars": 3096,
+        "bars": 3097,
         "first": "2015-01-02 00:00:00",
-        "last": "2026-12-08 00:00:00"
+        "last": "2026-12-09 00:00:00"
       },
       "GBPUSD": {
         "bars": 3097,
@@ -65,9 +65,9 @@
         "last": "2026-12-09 00:00:00"
       },
       "USDSEK": {
-        "bars": 3096,
+        "bars": 3097,
         "first": "2015-01-02 00:00:00",
-        "last": "2026-12-08 00:00:00"
+        "last": "2026-12-09 00:00:00"
       },
       "USDCHF": {
         "bars": 3096,
@@ -78,38 +78,38 @@
     "intraday_m5_recent": {
       "EURUSD": {
         "bars": 89862,
-        "first": "2025-09-25 07:55:00",
-        "last": "2026-12-09 09:50:00"
+        "first": "2025-09-25 12:55:00",
+        "last": "2026-12-09 14:50:00"
       },
       "USDJPY": {
         "bars": 89877,
-        "first": "2025-09-25 07:55:00",
-        "last": "2026-12-09 09:50:00"
+        "first": "2025-09-25 12:55:00",
+        "last": "2026-12-09 14:50:00"
       },
       "GBPUSD": {
         "bars": 89853,
-        "first": "2025-09-25 07:55:00",
-        "last": "2026-12-09 09:50:00"
+        "first": "2025-09-25 12:55:00",
+        "last": "2026-12-09 14:50:00"
       },
       "USDCAD": {
         "bars": 89880,
-        "first": "2025-09-25 07:55:00",
-        "last": "2026-12-09 09:50:00"
+        "first": "2025-09-25 12:55:00",
+        "last": "2026-12-09 14:50:00"
       },
       "USDSEK": {
         "bars": 89806,
-        "first": "2025-09-25 07:55:00",
-        "last": "2026-12-09 09:50:00"
+        "first": "2025-09-25 12:55:00",
+        "last": "2026-12-09 14:50:00"
       },
       "USDCHF": {
         "bars": 89880,
-        "first": "2025-09-25 07:55:00",
-        "last": "2026-12-09 09:50:00"
+        "first": "2025-09-25 12:55:00",
+        "last": "2026-12-09 14:50:00"
       },
       "USOUSD": {
         "bars": 85364,
-        "first": "2025-09-25 07:55:00",
-        "last": "2026-12-09 09:50:00"
+        "first": "2025-09-25 12:55:00",
+        "last": "2026-12-09 14:50:00"
       }
     },
     "sessions": 250,
@@ -166,7 +166,7 @@
       "tips10y": "2003-01-02"
     },
     "driver_last_dates": {
-      "dxy_mt5": "2026-12-08",
+      "dxy_mt5": "2026-12-09",
       "usd_broad": "2026-12-04",
       "wti": "2026-12-01",
       "us10y": "2026-12-07",
@@ -268,10 +268,10 @@
     "london_0800_1300": {
       "current_scale": {
         "for_session": "2026-12-09",
-        "usd": 26.48,
+        "usd": 26.53,
         "scale_used": "IV",
         "status": "ok",
-        "unadjusted_usd": 29.95,
+        "unadjusted_usd": 30.0,
         "release": {
           "class": "t1_out",
           "releases": "FOMC decision 19:00 (t1)",
@@ -315,14 +315,14 @@
           "gvz_closes_behind": 0,
           "iv_share": 0.1646,
           "iv_k": 0.6568,
-          "iv_raw_usd": 45.6,
-          "iv_forecast_usd": 29.95,
+          "iv_raw_usd": 45.67,
+          "iv_forecast_usd": 30.0,
           "iv_status": "ok"
         },
         "E_usd": 30.14,
         "E_raw_usd": 35.12,
         "E_calibration_k": 0.8583,
-        "percentile_in_sample": 20.4
+        "percentile_in_sample": 20.8
       },
       "ruler_distribution_usd": {
         "n": 250,
@@ -1651,10 +1651,10 @@
     "us_1300_2000": {
       "current_scale": {
         "for_session": "2026-12-09",
-        "usd": 61.5,
+        "usd": 61.59,
         "scale_used": "IV",
         "status": "ok",
-        "unadjusted_usd": 55.01,
+        "unadjusted_usd": 55.09,
         "release": {
           "class": "t1_in",
           "releases": "FOMC decision 19:00 (t1)",
@@ -1698,8 +1698,8 @@
           "gvz_closes_behind": 0,
           "iv_share": 0.4232,
           "iv_k": 0.7523,
-          "iv_raw_usd": 73.12,
-          "iv_forecast_usd": 55.01,
+          "iv_raw_usd": 73.22,
+          "iv_forecast_usd": 55.09,
           "iv_status": "ok"
         },
         "E_usd": 60.46,
@@ -10771,9 +10771,9 @@
     }
   },
   "reference_levels": {
-    "as_of_london": "2026-12-09 07:55",
-    "latest_price": 3772.12,
-    "latest_bar_london": "2026-12-09 07:50",
+    "as_of_london": "2026-12-09 12:55",
+    "latest_price": 3777.41,
+    "latest_bar_london": "2026-12-09 12:50",
     "rules": {
       "brief_max_distance_E": 2.0,
       "dedup_threshold_E": 0.1,
@@ -10844,15 +10844,21 @@
     "session_ranges": {
       "overnight": {
         "definition": "last daily reopen (after the 1-hour break) -> 08:00 London",
-        "status": "partial",
+        "status": "complete",
         "high": 3784.45,
         "low": 3736.57,
         "from_london": "2026-12-08 23:00",
-        "to_london": "2026-12-09 07:55"
+        "to_london": "2026-12-09 08:00"
       },
       "london_morning": {
         "definition": "08:00 -> 13:00 London; the US window's reference range",
-        "status": "not started"
+        "status": "partial",
+        "high": 3788.54,
+        "low": 3757.07,
+        "open": 3769.32,
+        "last": 3777.41,
+        "from_london": "2026-12-09 08:00",
+        "to_london": "2026-12-09 12:55"
       }
     },
     "swing_points": {
@@ -10863,7 +10869,7 @@
         "H4": 5
       },
       "d1_bars": 60,
-      "h4_bars": 360,
+      "h4_bars": 361,
       "d1_pivots": 10,
       "d1_unviolated": 4,
       "h4_pivots_distinct_turns": 28,
@@ -10878,16 +10884,16 @@
         "unfilled": 4
       },
       "H4": {
-        "bars": 360,
+        "bars": 361,
         "gaps_found": 73,
         "filled": 55,
         "unfilled": 18
       },
       "H1": {
-        "bars": 8,
-        "gaps_found": 2,
-        "filled": 1,
-        "unfilled": 1
+        "bars": 13,
+        "gaps_found": 3,
+        "filled": 3,
+        "unfilled": 0
       }
     },
     "distance_note": "distance_scale = (level - latest price) / the window's ruler (scale_usd, the published expected range); every E-named rule below is in rulers. distance_E and p_reach_E are the shadow calibrated 20-day E. The excursion arrays are measured from the window OPEN, so p_reach_from_array is exact only when the latest price is the window open; before the open it is an approximation. Levels within 0.1 rulers are 'at price' and carry no published percentage.",
@@ -10895,12 +10901,12 @@
     "confluence_note": "Within 0.15 rulers of a level, own entry included, over every candidate before dedup. confluence_sources (primary) = independent price events: labels printed by the same M5 bar are one source, a reaction level and the turns it was built from are one source, each round number and moving average is its own source. confluence_labels (secondary) = distinct level types. Neither is used in any probability. backed_by = the independent-source count, then each source's labels in short form (same-source labels joined by '/', round numbers as the price).",
     "windows": {
       "london_0800_1300": {
-        "window_status": "pre-open",
+        "window_status": "in progress",
         "scale_used": "IV",
         "scale_status": "ok",
-        "scale_usd": 26.48,
-        "expected_range_usd": 26.48,
-        "scale_unadjusted_usd": 29.95,
+        "scale_usd": 26.53,
+        "expected_range_usd": 26.53,
+        "scale_unadjusted_usd": 30.0,
         "release": {
           "class": "t1_out",
           "releases": "FOMC decision 19:00 (t1)",
@@ -10941,7 +10947,7 @@
         "E_raw_usd": 35.12,
         "E_calibration_k": 0.8583,
         "dedup_threshold_usd": 2.65,
-        "confluence_threshold_usd": 3.97,
+        "confluence_threshold_usd": 3.98,
         "brief_levels": [
           {
             "label": "prior day high",
@@ -10953,24 +10959,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 29.25,
-            "distance_scale": 1.105,
+            "distance_usd": 23.96,
+            "distance_scale": 0.903,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 27,
+              "hits": 44,
               "n": 250,
-              "rate": 0.108
+              "rate": 0.176
             },
             "p_reach_unpublished": {
-              "hits": 27,
+              "hits": 44,
               "n": 250,
-              "rate": 0.108
+              "rate": 0.176
             },
-            "distance_E": 0.97,
+            "distance_E": 0.795,
             "p_reach_E": {
-              "hits": 41,
+              "hits": 56,
               "n": 250,
-              "rate": 0.164
+              "rate": 0.224
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -10987,33 +10993,76 @@
             "level_set_role": "every session"
           },
           {
+            "label": "prior week high",
+            "type": "prior week",
+            "price": 3796.57,
+            "source": "D1 2026-11-30 -> 2026-12-04 (5 days); high on 2026-12-04",
+            "side": "up",
+            "at_price": false,
+            "partial": false,
+            "computed_to_london": null,
+            "touches": null,
+            "distance_usd": 19.16,
+            "distance_scale": 0.722,
+            "within_brief_range": true,
+            "p_reach_from_array": {
+              "hits": 69,
+              "n": 250,
+              "rate": 0.276
+            },
+            "p_reach_unpublished": {
+              "hits": 69,
+              "n": 250,
+              "rate": 0.276
+            },
+            "distance_E": 0.636,
+            "p_reach_E": {
+              "hits": 82,
+              "n": 250,
+              "rate": 0.328
+            },
+            "confluence_sources": 1,
+            "confluence_source_groups": [
+              [
+                "prior week high 3796.57"
+              ]
+            ],
+            "backed_by": "1: PW hi",
+            "confluence_labels": 1,
+            "confluence_types": {
+              "prior week": "prior week high 3796.57"
+            },
+            "absorbed": [],
+            "level_set_role": "when near"
+          },
+          {
             "label": "overnight high",
             "type": "overnight",
             "price": 3784.45,
-            "source": "overnight Tue 2026-12-08 23:00 -> 07:55 London (partial, as at 07:55)",
+            "source": "overnight Tue 2026-12-08 23:00 -> 08:00 London",
             "side": "up",
             "at_price": false,
-            "partial": true,
-            "computed_to_london": "2026-12-09 07:55",
+            "partial": false,
+            "computed_to_london": null,
             "touches": null,
-            "distance_usd": 12.33,
-            "distance_scale": 0.466,
+            "distance_usd": 7.04,
+            "distance_scale": 0.265,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 117,
+              "hits": 171,
               "n": 250,
-              "rate": 0.468
+              "rate": 0.684
             },
             "p_reach_unpublished": {
-              "hits": 117,
+              "hits": 171,
               "n": 250,
-              "rate": 0.468
+              "rate": 0.684
             },
-            "distance_E": 0.409,
+            "distance_E": 0.234,
             "p_reach_E": {
-              "hits": 125,
+              "hits": 173,
               "n": 250,
-              "rate": 0.5
+              "rate": 0.692
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -11039,24 +11088,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -13.52,
-            "distance_scale": -0.511,
+            "distance_usd": -18.81,
+            "distance_scale": -0.709,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 115,
+              "hits": 70,
               "n": 250,
-              "rate": 0.46
+              "rate": 0.28
             },
             "p_reach_unpublished": {
-              "hits": 115,
+              "hits": 70,
               "n": 250,
-              "rate": 0.46
+              "rate": 0.28
             },
-            "distance_E": -0.449,
+            "distance_E": -0.624,
             "p_reach_E": {
-              "hits": 129,
+              "hits": 86,
               "n": 250,
-              "rate": 0.516
+              "rate": 0.344
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -11085,24 +11134,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -17.34,
-            "distance_scale": -0.655,
+            "distance_usd": -22.63,
+            "distance_scale": -0.853,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 80,
+              "hits": 54,
               "n": 250,
-              "rate": 0.32
+              "rate": 0.216
             },
             "p_reach_unpublished": {
-              "hits": 80,
+              "hits": 54,
               "n": 250,
-              "rate": 0.32
+              "rate": 0.216
             },
-            "distance_E": -0.575,
+            "distance_E": -0.751,
             "p_reach_E": {
-              "hits": 92,
+              "hits": 64,
               "n": 250,
-              "rate": 0.368
+              "rate": 0.256
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -11125,30 +11174,30 @@
             "label": "overnight low",
             "type": "overnight",
             "price": 3736.57,
-            "source": "overnight Tue 2026-12-08 23:00 -> 07:55 London (partial, as at 07:55)",
+            "source": "overnight Tue 2026-12-08 23:00 -> 08:00 London",
             "side": "down",
             "at_price": false,
-            "partial": true,
-            "computed_to_london": "2026-12-09 07:55",
+            "partial": false,
+            "computed_to_london": null,
             "touches": null,
-            "distance_usd": -35.55,
-            "distance_scale": -1.343,
+            "distance_usd": -40.84,
+            "distance_scale": -1.539,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 21,
+              "hits": 18,
               "n": 250,
-              "rate": 0.084
+              "rate": 0.072
             },
             "p_reach_unpublished": {
-              "hits": 21,
+              "hits": 18,
               "n": 250,
-              "rate": 0.084
+              "rate": 0.072
             },
-            "distance_E": -1.179,
+            "distance_E": -1.355,
             "p_reach_E": {
-              "hits": 30,
+              "hits": 25,
               "n": 250,
-              "rate": 0.12
+              "rate": 0.1
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -11177,8 +11226,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 627.44,
-            "distance_scale": 23.695,
+            "distance_usd": 622.15,
+            "distance_scale": 23.451,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11190,7 +11239,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 20.818,
+            "distance_E": 20.642,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11219,8 +11268,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 573.63,
-            "distance_scale": 21.663,
+            "distance_usd": 568.34,
+            "distance_scale": 21.423,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11232,7 +11281,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 19.032,
+            "distance_E": 18.857,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11265,8 +11314,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 548.96,
-            "distance_scale": 20.731,
+            "distance_usd": 543.67,
+            "distance_scale": 20.493,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11278,7 +11327,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 18.214,
+            "distance_E": 18.038,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11318,8 +11367,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 543.56,
-            "distance_scale": 20.527,
+            "distance_usd": 538.27,
+            "distance_scale": 20.289,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11331,7 +11380,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 18.035,
+            "distance_E": 17.859,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11360,8 +11409,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 459.35,
-            "distance_scale": 17.347,
+            "distance_usd": 454.06,
+            "distance_scale": 17.115,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11373,7 +11422,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 15.241,
+            "distance_E": 15.065,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11406,8 +11455,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 453.29,
-            "distance_scale": 17.118,
+            "distance_usd": 448.0,
+            "distance_scale": 16.887,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11419,7 +11468,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 15.039,
+            "distance_E": 14.864,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11465,8 +11514,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": 2,
-            "distance_usd": 446.09,
-            "distance_scale": 16.846,
+            "distance_usd": 440.8,
+            "distance_scale": 16.615,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11478,7 +11527,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 14.801,
+            "distance_E": 14.625,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11516,8 +11565,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": 2,
-            "distance_usd": 427.49,
-            "distance_scale": 16.144,
+            "distance_usd": 422.2,
+            "distance_scale": 15.914,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11529,7 +11578,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 14.183,
+            "distance_E": 14.008,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11574,8 +11623,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 395.01,
-            "distance_scale": 14.917,
+            "distance_usd": 389.72,
+            "distance_scale": 14.69,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11587,7 +11636,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 13.106,
+            "distance_E": 12.93,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11620,8 +11669,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 383.31,
-            "distance_scale": 14.475,
+            "distance_usd": 378.02,
+            "distance_scale": 14.249,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11633,7 +11682,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 12.718,
+            "distance_E": 12.542,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11671,8 +11720,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 376.42,
-            "distance_scale": 14.215,
+            "distance_usd": 371.13,
+            "distance_scale": 13.989,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11684,7 +11733,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 12.489,
+            "distance_E": 12.314,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11730,8 +11779,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 316.45,
-            "distance_scale": 11.951,
+            "distance_usd": 311.16,
+            "distance_scale": 11.729,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11743,7 +11792,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 10.499,
+            "distance_E": 10.324,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11776,8 +11825,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 294.8,
-            "distance_scale": 11.133,
+            "distance_usd": 289.51,
+            "distance_scale": 10.913,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11789,7 +11838,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 9.781,
+            "distance_E": 9.606,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11827,8 +11876,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 266.04,
-            "distance_scale": 10.047,
+            "distance_usd": 260.75,
+            "distance_scale": 9.828,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11840,7 +11889,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 8.827,
+            "distance_E": 8.651,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11873,8 +11922,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 228.37,
-            "distance_scale": 8.624,
+            "distance_usd": 223.08,
+            "distance_scale": 8.409,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -11886,7 +11935,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.577,
+            "distance_E": 7.401,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11928,20 +11977,20 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 183.31,
-            "distance_scale": 6.923,
+            "distance_usd": 178.02,
+            "distance_scale": 6.71,
             "within_brief_range": false,
             "p_reach_from_array": {
-              "hits": 0,
+              "hits": 1,
               "n": 250,
-              "rate": 0.0
+              "rate": 0.004
             },
             "p_reach_unpublished": {
-              "hits": 0,
+              "hits": 1,
               "n": 250,
-              "rate": 0.0
+              "rate": 0.004
             },
-            "distance_E": 6.082,
+            "distance_E": 5.906,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -11974,8 +12023,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 168.49,
-            "distance_scale": 6.363,
+            "distance_usd": 163.2,
+            "distance_scale": 6.151,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 1,
@@ -11987,7 +12036,7 @@
               "n": 250,
               "rate": 0.004
             },
-            "distance_E": 5.59,
+            "distance_E": 5.415,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -12016,8 +12065,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 150.94,
-            "distance_scale": 5.7,
+            "distance_usd": 145.65,
+            "distance_scale": 5.49,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 1,
@@ -12029,7 +12078,7 @@
               "n": 250,
               "rate": 0.004
             },
-            "distance_E": 5.008,
+            "distance_E": 4.832,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -12071,8 +12120,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 118.79,
-            "distance_scale": 4.486,
+            "distance_usd": 113.5,
+            "distance_scale": 4.278,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 1,
@@ -12084,7 +12133,7 @@
               "n": 250,
               "rate": 0.004
             },
-            "distance_E": 3.941,
+            "distance_E": 3.766,
             "p_reach_E": {
               "hits": 2,
               "n": 250,
@@ -12113,24 +12162,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 50.98,
-            "distance_scale": 1.925,
+            "distance_usd": 45.69,
+            "distance_scale": 1.722,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 6,
+              "hits": 8,
               "n": 250,
-              "rate": 0.024
+              "rate": 0.032
             },
             "p_reach_unpublished": {
-              "hits": 6,
+              "hits": 8,
               "n": 250,
-              "rate": 0.024
+              "rate": 0.032
             },
-            "distance_E": 1.691,
+            "distance_E": 1.516,
             "p_reach_E": {
-              "hits": 7,
+              "hits": 12,
               "n": 250,
-              "rate": 0.028
+              "rate": 0.048
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -12172,24 +12221,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 29.25,
-            "distance_scale": 1.105,
+            "distance_usd": 23.96,
+            "distance_scale": 0.903,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 27,
+              "hits": 44,
               "n": 250,
-              "rate": 0.108
+              "rate": 0.176
             },
             "p_reach_unpublished": {
-              "hits": 27,
+              "hits": 44,
               "n": 250,
-              "rate": 0.108
+              "rate": 0.176
             },
-            "distance_E": 0.97,
+            "distance_E": 0.795,
             "p_reach_E": {
-              "hits": 41,
+              "hits": 56,
               "n": 250,
-              "rate": 0.164
+              "rate": 0.224
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -12225,24 +12274,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 24.45,
-            "distance_scale": 0.923,
+            "distance_usd": 19.16,
+            "distance_scale": 0.722,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 43,
+              "hits": 69,
               "n": 250,
-              "rate": 0.172
+              "rate": 0.276
             },
             "p_reach_unpublished": {
-              "hits": 43,
+              "hits": 69,
               "n": 250,
-              "rate": 0.172
+              "rate": 0.276
             },
-            "distance_E": 0.811,
+            "distance_E": 0.636,
             "p_reach_E": {
-              "hits": 54,
+              "hits": 82,
               "n": 250,
-              "rate": 0.216
+              "rate": 0.328
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -12265,30 +12314,30 @@
             "label": "overnight high",
             "type": "overnight",
             "price": 3784.45,
-            "source": "overnight Tue 2026-12-08 23:00 -> 07:55 London (partial, as at 07:55)",
+            "source": "overnight Tue 2026-12-08 23:00 -> 08:00 London",
             "side": "up",
             "at_price": false,
-            "partial": true,
-            "computed_to_london": "2026-12-09 07:55",
+            "partial": false,
+            "computed_to_london": null,
             "touches": null,
-            "distance_usd": 12.33,
-            "distance_scale": 0.466,
+            "distance_usd": 7.04,
+            "distance_scale": 0.265,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 117,
+              "hits": 171,
               "n": 250,
-              "rate": 0.468
+              "rate": 0.684
             },
             "p_reach_unpublished": {
-              "hits": 117,
+              "hits": 171,
               "n": 250,
-              "rate": 0.468
+              "rate": 0.684
             },
-            "distance_E": 0.409,
+            "distance_E": 0.234,
             "p_reach_E": {
-              "hits": 125,
+              "hits": 173,
               "n": 250,
-              "rate": 0.5
+              "rate": 0.692
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -12304,57 +12353,42 @@
             "absorbed": []
           },
           {
-            "label": "H1 FVG bearish",
-            "type": "H1 FVG",
-            "price": 3772.91,
-            "source": "H1 fair value gap 3772.91-3776.52, bars 2026-12-09 06:00 -> 2026-12-09 08:00 server, unfilled (part-filled)",
-            "side": "up",
+            "label": "round 25",
+            "type": "round number",
+            "price": 3775.0,
+            "source": "round number",
+            "side": "down",
             "at_price": true,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 0.79,
-            "distance_scale": 0.03,
+            "distance_usd": -2.41,
+            "distance_scale": -0.091,
             "within_brief_range": true,
             "p_reach_from_array": null,
             "p_reach_unpublished": {
-              "hits": 246,
+              "hits": 222,
               "n": 250,
-              "rate": 0.984
+              "rate": 0.888
             },
-            "distance_E": 0.026,
+            "distance_E": -0.08,
             "p_reach_E": {
-              "hits": 246,
+              "hits": 226,
               "n": 250,
-              "rate": 0.984
+              "rate": 0.904
             },
-            "confluence_sources": 2,
+            "confluence_sources": 1,
             "confluence_source_groups": [
-              [
-                "H1 FVG bearish 3772.91"
-              ],
               [
                 "round 25 3775.00"
               ]
             ],
-            "backed_by": "2: H1 fvg-, 3775",
-            "confluence_labels": 2,
+            "backed_by": "1: 3775",
+            "confluence_labels": 1,
             "confluence_types": {
-              "H1 FVG": "H1 FVG bearish 3772.91",
               "round number": "round 25 3775.00"
             },
-            "zone_low": 3772.91,
-            "zone_high": 3776.52,
-            "zone_width_usd": 3.61,
-            "formed_server": "2026-12-09 09:00",
-            "absorbed": [
-              {
-                "label": "round 25",
-                "price": 3775.0,
-                "partial": false,
-                "computed_to_london": null
-              }
-            ]
+            "absorbed": []
           },
           {
             "label": "prior day close",
@@ -12366,24 +12400,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -13.52,
-            "distance_scale": -0.511,
+            "distance_usd": -18.81,
+            "distance_scale": -0.709,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 115,
+              "hits": 70,
               "n": 250,
-              "rate": 0.46
+              "rate": 0.28
             },
             "p_reach_unpublished": {
-              "hits": 115,
+              "hits": 70,
               "n": 250,
-              "rate": 0.46
+              "rate": 0.28
             },
-            "distance_E": -0.449,
+            "distance_E": -0.624,
             "p_reach_E": {
-              "hits": 129,
+              "hits": 86,
               "n": 250,
-              "rate": 0.516
+              "rate": 0.344
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -12411,24 +12445,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -17.34,
-            "distance_scale": -0.655,
+            "distance_usd": -22.63,
+            "distance_scale": -0.853,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 80,
+              "hits": 54,
               "n": 250,
-              "rate": 0.32
+              "rate": 0.216
             },
             "p_reach_unpublished": {
-              "hits": 80,
+              "hits": 54,
               "n": 250,
-              "rate": 0.32
+              "rate": 0.216
             },
-            "distance_E": -0.575,
+            "distance_E": -0.751,
             "p_reach_E": {
-              "hits": 92,
+              "hits": 64,
               "n": 250,
-              "rate": 0.368
+              "rate": 0.256
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -12456,24 +12490,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -22.12,
-            "distance_scale": -0.835,
+            "distance_usd": -27.41,
+            "distance_scale": -1.033,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 55,
+              "hits": 37,
               "n": 250,
-              "rate": 0.22
+              "rate": 0.148
             },
             "p_reach_unpublished": {
-              "hits": 55,
+              "hits": 37,
               "n": 250,
-              "rate": 0.22
+              "rate": 0.148
             },
-            "distance_E": -0.734,
+            "distance_E": -0.909,
             "p_reach_E": {
-              "hits": 72,
+              "hits": 51,
               "n": 250,
-              "rate": 0.288
+              "rate": 0.204
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -12492,30 +12526,30 @@
             "label": "overnight low",
             "type": "overnight",
             "price": 3736.57,
-            "source": "overnight Tue 2026-12-08 23:00 -> 07:55 London (partial, as at 07:55)",
+            "source": "overnight Tue 2026-12-08 23:00 -> 08:00 London",
             "side": "down",
             "at_price": false,
-            "partial": true,
-            "computed_to_london": "2026-12-09 07:55",
+            "partial": false,
+            "computed_to_london": null,
             "touches": null,
-            "distance_usd": -35.55,
-            "distance_scale": -1.343,
+            "distance_usd": -40.84,
+            "distance_scale": -1.539,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 21,
+              "hits": 18,
               "n": 250,
-              "rate": 0.084
+              "rate": 0.072
             },
             "p_reach_unpublished": {
-              "hits": 21,
+              "hits": 18,
               "n": 250,
-              "rate": 0.084
+              "rate": 0.072
             },
-            "distance_E": -1.179,
+            "distance_E": -1.355,
             "p_reach_E": {
-              "hits": 30,
+              "hits": 25,
               "n": 250,
-              "rate": 0.12
+              "rate": 0.1
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -12549,24 +12583,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -57.08,
-            "distance_scale": -2.156,
+            "distance_usd": -62.37,
+            "distance_scale": -2.351,
             "within_brief_range": false,
             "p_reach_from_array": {
-              "hits": 7,
+              "hits": 5,
               "n": 250,
-              "rate": 0.028
+              "rate": 0.02
             },
             "p_reach_unpublished": {
-              "hits": 7,
+              "hits": 5,
               "n": 250,
-              "rate": 0.028
+              "rate": 0.02
             },
-            "distance_E": -1.894,
+            "distance_E": -2.069,
             "p_reach_E": {
-              "hits": 15,
+              "hits": 9,
               "n": 250,
-              "rate": 0.06
+              "rate": 0.036
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -12591,8 +12625,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -65.82,
-            "distance_scale": -2.486,
+            "distance_usd": -71.11,
+            "distance_scale": -2.68,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 5,
@@ -12604,7 +12638,7 @@
               "n": 250,
               "rate": 0.02
             },
-            "distance_E": -2.184,
+            "distance_E": -2.359,
             "p_reach_E": {
               "hits": 7,
               "n": 250,
@@ -12637,8 +12671,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -141.49,
-            "distance_scale": -5.343,
+            "distance_usd": -146.78,
+            "distance_scale": -5.533,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -12650,7 +12684,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -4.694,
+            "distance_E": -4.87,
             "p_reach_E": {
               "hits": 2,
               "n": 250,
@@ -12688,8 +12722,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -149.87,
-            "distance_scale": -5.66,
+            "distance_usd": -155.16,
+            "distance_scale": -5.848,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -12701,7 +12735,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -4.972,
+            "distance_E": -5.148,
             "p_reach_E": {
               "hits": 2,
               "n": 250,
@@ -12734,8 +12768,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -201.37,
-            "distance_scale": -7.605,
+            "distance_usd": -206.66,
+            "distance_scale": -7.79,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -12747,7 +12781,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -6.681,
+            "distance_E": -6.857,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -12785,8 +12819,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -220.84,
-            "distance_scale": -8.34,
+            "distance_usd": -226.13,
+            "distance_scale": -8.524,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -12798,7 +12832,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -7.327,
+            "distance_E": -7.503,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -12831,8 +12865,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -345.55,
-            "distance_scale": -13.049,
+            "distance_usd": -350.84,
+            "distance_scale": -13.224,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -12844,7 +12878,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -11.465,
+            "distance_E": -11.64,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -12896,8 +12930,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -345.55,
-            "distance_scale": -13.049,
+            "distance_usd": -350.84,
+            "distance_scale": -13.224,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -12909,7 +12943,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -11.465,
+            "distance_E": -11.64,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -12945,8 +12979,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": 3,
-            "distance_usd": 375.19,
-            "distance_scale": 14.169,
+            "distance_usd": 369.9,
+            "distance_scale": 13.943,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -12958,7 +12992,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 12.448,
+            "distance_E": 12.273,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -12994,8 +13028,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 376.42,
-            "distance_scale": 14.215,
+            "distance_usd": 371.13,
+            "distance_scale": 13.989,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13007,7 +13041,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 12.489,
+            "distance_E": 12.314,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13043,8 +13077,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 445.06,
-            "distance_scale": 16.807,
+            "distance_usd": 439.77,
+            "distance_scale": 16.576,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13056,7 +13090,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 14.766,
+            "distance_E": 14.591,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13090,8 +13124,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -345.55,
-            "distance_scale": -13.049,
+            "distance_usd": -350.84,
+            "distance_scale": -13.224,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13103,7 +13137,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -11.465,
+            "distance_E": -11.64,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13139,8 +13173,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 426.63,
-            "distance_scale": 16.111,
+            "distance_usd": 421.34,
+            "distance_scale": 15.882,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13152,7 +13186,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 14.155,
+            "distance_E": 13.979,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13187,8 +13221,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 428.35,
-            "distance_scale": 16.176,
+            "distance_usd": 423.06,
+            "distance_scale": 15.946,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13200,7 +13234,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 14.212,
+            "distance_E": 14.036,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13235,8 +13269,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -201.37,
-            "distance_scale": -7.605,
+            "distance_usd": -206.66,
+            "distance_scale": -7.79,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13248,7 +13282,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -6.681,
+            "distance_E": -6.857,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -13282,24 +13316,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 50.98,
-            "distance_scale": 1.925,
+            "distance_usd": 45.69,
+            "distance_scale": 1.722,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 6,
+              "hits": 8,
               "n": 250,
-              "rate": 0.024
+              "rate": 0.032
             },
             "p_reach_unpublished": {
-              "hits": 6,
+              "hits": 8,
               "n": 250,
-              "rate": 0.024
+              "rate": 0.032
             },
-            "distance_E": 1.691,
+            "distance_E": 1.516,
             "p_reach_E": {
-              "hits": 7,
+              "hits": 12,
               "n": 250,
-              "rate": 0.028
+              "rate": 0.048
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -13335,8 +13369,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 453.29,
-            "distance_scale": 17.118,
+            "distance_usd": 448.0,
+            "distance_scale": 16.887,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13348,7 +13382,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 15.039,
+            "distance_E": 14.864,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13388,24 +13422,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -35.55,
-            "distance_scale": -1.343,
+            "distance_usd": -40.84,
+            "distance_scale": -1.539,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 21,
+              "hits": 18,
               "n": 250,
-              "rate": 0.084
+              "rate": 0.072
             },
             "p_reach_unpublished": {
-              "hits": 21,
+              "hits": 18,
               "n": 250,
-              "rate": 0.084
+              "rate": 0.072
             },
-            "distance_E": -1.179,
+            "distance_E": -1.355,
             "p_reach_E": {
-              "hits": 30,
+              "hits": 25,
               "n": 250,
-              "rate": 0.12
+              "rate": 0.1
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -13439,8 +13473,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -141.49,
-            "distance_scale": -5.343,
+            "distance_usd": -146.78,
+            "distance_scale": -5.533,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13452,7 +13486,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -4.694,
+            "distance_E": -4.87,
             "p_reach_E": {
               "hits": 2,
               "n": 250,
@@ -13490,24 +13524,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 50.98,
-            "distance_scale": 1.925,
+            "distance_usd": 45.69,
+            "distance_scale": 1.722,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 6,
+              "hits": 8,
               "n": 250,
-              "rate": 0.024
+              "rate": 0.032
             },
             "p_reach_unpublished": {
-              "hits": 6,
+              "hits": 8,
               "n": 250,
-              "rate": 0.024
+              "rate": 0.032
             },
-            "distance_E": 1.691,
+            "distance_E": 1.516,
             "p_reach_E": {
-              "hits": 7,
+              "hits": 12,
               "n": 250,
-              "rate": 0.028
+              "rate": 0.048
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -13543,8 +13577,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 150.94,
-            "distance_scale": 5.7,
+            "distance_usd": 145.65,
+            "distance_scale": 5.49,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 1,
@@ -13556,7 +13590,7 @@
               "n": 250,
               "rate": 0.004
             },
-            "distance_E": 5.008,
+            "distance_E": 4.832,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -13594,8 +13628,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 228.37,
-            "distance_scale": 8.624,
+            "distance_usd": 223.08,
+            "distance_scale": 8.409,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13607,7 +13641,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.577,
+            "distance_E": 7.401,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13645,8 +13679,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 294.8,
-            "distance_scale": 11.133,
+            "distance_usd": 289.51,
+            "distance_scale": 10.913,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13658,7 +13692,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 9.781,
+            "distance_E": 9.606,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13696,8 +13730,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 383.31,
-            "distance_scale": 14.475,
+            "distance_usd": 378.02,
+            "distance_scale": 14.249,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13709,7 +13743,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 12.718,
+            "distance_E": 12.542,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13747,8 +13781,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 453.29,
-            "distance_scale": 17.118,
+            "distance_usd": 448.0,
+            "distance_scale": 16.887,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13760,7 +13794,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 15.039,
+            "distance_E": 14.864,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13800,8 +13834,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 548.22,
-            "distance_scale": 20.703,
+            "distance_usd": 542.93,
+            "distance_scale": 20.465,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -13813,7 +13847,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 18.189,
+            "distance_E": 18.014,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -13853,24 +13887,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 27.88,
-            "distance_scale": 1.053,
+            "distance_usd": 22.59,
+            "distance_scale": 0.851,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 30,
+              "hits": 48,
               "n": 250,
-              "rate": 0.12
+              "rate": 0.192
             },
             "p_reach_unpublished": {
-              "hits": 30,
+              "hits": 48,
               "n": 250,
-              "rate": 0.12
+              "rate": 0.192
             },
-            "distance_E": 0.925,
+            "distance_E": 0.75,
             "p_reach_E": {
-              "hits": 44,
+              "hits": 64,
               "n": 250,
-              "rate": 0.176
+              "rate": 0.256
             },
             "confluence_sources": 3,
             "confluence_source_groups": [
@@ -13890,55 +13924,6 @@
               "round number": "round 50 3800.00",
               "prior day": "prior day high 3801.37",
               "prior week": "prior week high 3796.57"
-            }
-          },
-          {
-            "label": "round 25",
-            "price": 3775.0,
-            "source": "round number",
-            "dropped_for": "H1 FVG bearish 3772.91",
-            "gap_usd": 2.09,
-            "gap_E": 0.079,
-            "reason": "within 0.1 E ($2.65) of higher-priority H1 FVG bearish",
-            "type": "round number",
-            "side": "up",
-            "at_price": false,
-            "partial": false,
-            "computed_to_london": null,
-            "touches": null,
-            "distance_usd": 2.88,
-            "distance_scale": 0.109,
-            "within_brief_range": true,
-            "p_reach_from_array": {
-              "hits": 218,
-              "n": 250,
-              "rate": 0.872
-            },
-            "p_reach_unpublished": {
-              "hits": 218,
-              "n": 250,
-              "rate": 0.872
-            },
-            "distance_E": 0.096,
-            "p_reach_E": {
-              "hits": 221,
-              "n": 250,
-              "rate": 0.884
-            },
-            "confluence_sources": 2,
-            "confluence_source_groups": [
-              [
-                "round 25 3775.00"
-              ],
-              [
-                "H1 FVG bearish 3772.91"
-              ]
-            ],
-            "backed_by": "2: 3775, H1 fvg-",
-            "confluence_labels": 2,
-            "confluence_types": {
-              "round number": "round 25 3775.00",
-              "H1 FVG": "H1 FVG bearish 3772.91"
             }
           }
         ],
@@ -13993,7 +13978,7 @@
                   "price": 3798,
                   "pct": 27.0,
                   "count": 478,
-                  "near_level": null
+                  "near_level": "prior week high 3797"
                 },
                 {
                   "fraction_E": 0.5,
@@ -14011,7 +13996,7 @@
                 }
               ],
               "based_on_breaks": 1770,
-              "text": "Overnight high 3784: if 3787 breaks up\nHeld 60% of 1,941 visits, broke 35%\n72% of past breaks reached 3790\n48% reached 3793\n27% reached 3798\n15% reached 3803 (prior day high 3801)\n5% reached 3810\nBased on 1,770 London breaks up."
+              "text": "Overnight high 3784: if 3787 breaks up\nHeld 60% of 1,941 visits, broke 35%\n72% of past breaks reached 3790\n48% reached 3793\n27% reached 3798 (prior week high 3797)\n15% reached 3803 (prior day high 3801)\n5% reached 3810\nBased on 1,770 London breaks up."
             },
             {
               "label": "prior day close",
@@ -14066,6 +14051,60 @@
               ],
               "based_on_breaks": 1716,
               "text": "Prior day close 3759: if 3756 breaks down\nHeld 63% of 1,349 visits, broke 31%\n73% of past breaks reached 3753 (prior day low 3755)\n50% reached 3750\n28% reached 3745\n15% reached 3741\n5% reached 3733\nBased on 1,716 London breaks down."
+            },
+            {
+              "label": "prior week high",
+              "price": 3796.57,
+              "direction": "up",
+              "trigger": 3800,
+              "held": {
+                "visits": 239,
+                "held": 151,
+                "broke": 68,
+                "held_pct": 63,
+                "broke_pct": 28,
+                "level_type": "prior week high",
+                "approach": "from below"
+              },
+              "rungs": [
+                {
+                  "fraction_E": 0.1,
+                  "price": 3803,
+                  "pct": 71.8,
+                  "count": 1271,
+                  "near_level": "prior day high 3801"
+                },
+                {
+                  "fraction_E": 0.2,
+                  "price": 3806,
+                  "pct": 48.1,
+                  "count": 852,
+                  "near_level": null
+                },
+                {
+                  "fraction_E": 0.35,
+                  "price": 3810,
+                  "pct": 27.0,
+                  "count": 478,
+                  "near_level": null
+                },
+                {
+                  "fraction_E": 0.5,
+                  "price": 3815,
+                  "pct": 14.6,
+                  "count": 258,
+                  "near_level": null
+                },
+                {
+                  "fraction_E": 0.75,
+                  "price": 3822,
+                  "pct": 4.7,
+                  "count": 84,
+                  "near_level": null
+                }
+              ],
+              "based_on_breaks": 1770,
+              "text": "Prior week high 3797: if 3800 breaks up\nHeld 63% of 239 visits, broke 28%\n72% of past breaks reached 3803 (prior day high 3801)\n48% reached 3806\n27% reached 3810\n15% reached 3815\n5% reached 3822\nBased on 1,770 London breaks up."
             },
             {
               "label": "prior day low",
@@ -14258,9 +14297,9 @@
         "window_status": "pre-open",
         "scale_used": "IV",
         "scale_status": "ok",
-        "scale_usd": 61.5,
-        "expected_range_usd": 61.5,
-        "scale_unadjusted_usd": 55.01,
+        "scale_usd": 61.59,
+        "expected_range_usd": 61.59,
+        "scale_unadjusted_usd": 55.09,
         "release": {
           "class": "t1_in",
           "releases": "FOMC decision 19:00 (t1)",
@@ -14300,8 +14339,8 @@
         "E_usd": 60.46,
         "E_raw_usd": 69.85,
         "E_calibration_k": 0.8656,
-        "dedup_threshold_usd": 6.15,
-        "confluence_threshold_usd": 9.22,
+        "dedup_threshold_usd": 6.16,
+        "confluence_threshold_usd": 9.24,
         "brief_levels": [
           {
             "label": "prior week high",
@@ -14313,24 +14352,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 24.45,
-            "distance_scale": 0.398,
+            "distance_usd": 19.16,
+            "distance_scale": 0.311,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 129,
+              "hits": 149,
               "n": 250,
-              "rate": 0.516
+              "rate": 0.596
             },
             "p_reach_unpublished": {
-              "hits": 129,
+              "hits": 149,
               "n": 250,
-              "rate": 0.516
+              "rate": 0.596
             },
-            "distance_E": 0.404,
+            "distance_E": 0.317,
             "p_reach_E": {
-              "hits": 127,
+              "hits": 149,
               "n": 250,
-              "rate": 0.508
+              "rate": 0.596
             },
             "confluence_sources": 3,
             "confluence_source_groups": [
@@ -14371,30 +14410,30 @@
             "label": "overnight high",
             "type": "overnight",
             "price": 3784.45,
-            "source": "overnight Tue 2026-12-08 23:00 -> 07:55 London (partial, as at 07:55)",
+            "source": "overnight Tue 2026-12-08 23:00 -> 08:00 London",
             "side": "up",
             "at_price": false,
-            "partial": true,
-            "computed_to_london": "2026-12-09 07:55",
+            "partial": false,
+            "computed_to_london": null,
             "touches": null,
-            "distance_usd": 12.33,
-            "distance_scale": 0.2,
+            "distance_usd": 7.04,
+            "distance_scale": 0.114,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 186,
+              "hits": 207,
               "n": 250,
-              "rate": 0.744
+              "rate": 0.828
             },
             "p_reach_unpublished": {
-              "hits": 186,
+              "hits": 207,
               "n": 250,
-              "rate": 0.744
+              "rate": 0.828
             },
-            "distance_E": 0.204,
+            "distance_E": 0.116,
             "p_reach_E": {
-              "hits": 185,
+              "hits": 206,
               "n": 250,
-              "rate": 0.74
+              "rate": 0.824
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -14420,24 +14459,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -17.34,
-            "distance_scale": -0.282,
+            "distance_usd": -22.63,
+            "distance_scale": -0.367,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 177,
+              "hits": 153,
               "n": 250,
-              "rate": 0.708
+              "rate": 0.612
             },
             "p_reach_unpublished": {
-              "hits": 177,
+              "hits": 153,
               "n": 250,
-              "rate": 0.708
+              "rate": 0.612
             },
-            "distance_E": -0.287,
+            "distance_E": -0.374,
             "p_reach_E": {
-              "hits": 175,
+              "hits": 154,
               "n": 250,
-              "rate": 0.7
+              "rate": 0.616
             },
             "confluence_sources": 3,
             "confluence_source_groups": [
@@ -14477,30 +14516,30 @@
             "label": "overnight low",
             "type": "overnight",
             "price": 3736.57,
-            "source": "overnight Tue 2026-12-08 23:00 -> 07:55 London (partial, as at 07:55)",
+            "source": "overnight Tue 2026-12-08 23:00 -> 08:00 London",
             "side": "down",
             "at_price": false,
-            "partial": true,
-            "computed_to_london": "2026-12-09 07:55",
+            "partial": false,
+            "computed_to_london": null,
             "touches": null,
-            "distance_usd": -35.55,
-            "distance_scale": -0.578,
+            "distance_usd": -40.84,
+            "distance_scale": -0.663,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 105,
+              "hits": 83,
               "n": 250,
-              "rate": 0.42
+              "rate": 0.332
             },
             "p_reach_unpublished": {
-              "hits": 105,
+              "hits": 83,
               "n": 250,
-              "rate": 0.42
+              "rate": 0.332
             },
-            "distance_E": -0.588,
+            "distance_E": -0.675,
             "p_reach_E": {
-              "hits": 107,
+              "hits": 79,
               "n": 250,
-              "rate": 0.428
+              "rate": 0.316
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -14521,22 +14560,22 @@
           {
             "label": "prior day high",
             "price": 3801.37,
-            "reason": "within 0.1 E ($6.15) of prior week high; shown as one row"
+            "reason": "within 0.1 E ($6.16) of prior week high; shown as one row"
           },
           {
             "label": "prior day close",
             "price": 3758.6,
-            "reason": "within 0.1 E ($6.15) of prior day low; shown as one row"
+            "reason": "within 0.1 E ($6.16) of prior day low; shown as one row"
           },
           {
             "label": "round 50",
             "price": 3750.0,
-            "reason": "within 0.1 E ($6.15) of prior day low; shown as one row"
+            "reason": "within 0.1 E ($6.16) of prior day low; shown as one row"
           },
           {
             "label": "round 50",
             "price": 3800.0,
-            "reason": "within 0.1 E ($6.15) of prior week high; shown as one row"
+            "reason": "within 0.1 E ($6.16) of prior week high; shown as one row"
           }
         ],
         "levels": [
@@ -14550,8 +14589,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 627.44,
-            "distance_scale": 10.202,
+            "distance_usd": 622.15,
+            "distance_scale": 10.101,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -14563,7 +14602,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 10.378,
+            "distance_E": 10.29,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -14592,8 +14631,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 573.63,
-            "distance_scale": 9.327,
+            "distance_usd": 568.34,
+            "distance_scale": 9.228,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -14605,7 +14644,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 9.488,
+            "distance_E": 9.4,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -14638,8 +14677,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 548.96,
-            "distance_scale": 8.926,
+            "distance_usd": 543.67,
+            "distance_scale": 8.827,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -14651,7 +14690,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 9.08,
+            "distance_E": 8.992,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -14701,8 +14740,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 453.29,
-            "distance_scale": 7.371,
+            "distance_usd": 448.0,
+            "distance_scale": 7.274,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -14714,7 +14753,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.497,
+            "distance_E": 7.41,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -14774,8 +14813,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": 2,
-            "distance_usd": 446.09,
-            "distance_scale": 7.253,
+            "distance_usd": 440.8,
+            "distance_scale": 7.157,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -14787,7 +14826,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.378,
+            "distance_E": 7.291,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -14832,8 +14871,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": 2,
-            "distance_usd": 427.49,
-            "distance_scale": 6.951,
+            "distance_usd": 422.2,
+            "distance_scale": 6.855,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -14845,7 +14884,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.071,
+            "distance_E": 6.983,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -14890,8 +14929,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 395.01,
-            "distance_scale": 6.423,
+            "distance_usd": 389.72,
+            "distance_scale": 6.328,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -14903,7 +14942,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 6.533,
+            "distance_E": 6.446,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -14936,8 +14975,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 383.31,
-            "distance_scale": 6.233,
+            "distance_usd": 378.02,
+            "distance_scale": 6.138,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -14949,7 +14988,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 6.34,
+            "distance_E": 6.252,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -14995,8 +15034,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 376.42,
-            "distance_scale": 6.121,
+            "distance_usd": 371.13,
+            "distance_scale": 6.026,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -15008,7 +15047,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 6.226,
+            "distance_E": 6.138,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -15060,8 +15099,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 316.45,
-            "distance_scale": 5.146,
+            "distance_usd": 311.16,
+            "distance_scale": 5.052,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -15073,7 +15112,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 5.234,
+            "distance_E": 5.147,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -15106,8 +15145,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 294.8,
-            "distance_scale": 4.793,
+            "distance_usd": 289.51,
+            "distance_scale": 4.701,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -15119,7 +15158,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 4.876,
+            "distance_E": 4.788,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -15157,8 +15196,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 266.04,
-            "distance_scale": 4.326,
+            "distance_usd": 260.75,
+            "distance_scale": 4.234,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -15170,7 +15209,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 4.4,
+            "distance_E": 4.313,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -15203,8 +15242,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 228.37,
-            "distance_scale": 3.713,
+            "distance_usd": 223.08,
+            "distance_scale": 3.622,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -15216,7 +15255,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 3.777,
+            "distance_E": 3.69,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -15258,8 +15297,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 183.31,
-            "distance_scale": 2.981,
+            "distance_usd": 178.02,
+            "distance_scale": 2.89,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -15271,7 +15310,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 3.032,
+            "distance_E": 2.944,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -15304,8 +15343,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 168.49,
-            "distance_scale": 2.74,
+            "distance_usd": 163.2,
+            "distance_scale": 2.65,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -15317,7 +15356,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 2.787,
+            "distance_E": 2.699,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -15346,24 +15385,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 150.94,
-            "distance_scale": 2.454,
+            "distance_usd": 145.65,
+            "distance_scale": 2.365,
             "within_brief_range": false,
             "p_reach_from_array": {
-              "hits": 1,
+              "hits": 2,
               "n": 250,
-              "rate": 0.004
+              "rate": 0.008
             },
             "p_reach_unpublished": {
-              "hits": 1,
+              "hits": 2,
               "n": 250,
-              "rate": 0.004
+              "rate": 0.008
             },
-            "distance_E": 2.497,
+            "distance_E": 2.409,
             "p_reach_E": {
-              "hits": 1,
+              "hits": 2,
               "n": 250,
-              "rate": 0.004
+              "rate": 0.008
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -15392,17 +15431,17 @@
             ]
           },
           {
-            "label": "H4 swing high",
-            "type": "H4 swing",
-            "price": 3890.91,
-            "source": "H4 pivot (5 bars each side) at 2026-11-17 16:00 server, unviolated",
+            "label": "round 50",
+            "type": "round number",
+            "price": 3900.0,
+            "source": "round number",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 118.79,
-            "distance_scale": 1.932,
+            "distance_usd": 122.59,
+            "distance_scale": 1.99,
             "within_brief_range": true,
             "p_reach_from_array": {
               "hits": 3,
@@ -15414,22 +15453,72 @@
               "n": 250,
               "rate": 0.012
             },
-            "distance_E": 1.965,
+            "distance_E": 2.028,
             "p_reach_E": {
               "hits": 3,
               "n": 250,
               "rate": 0.012
             },
-            "confluence_sources": 1,
+            "confluence_sources": 2,
             "confluence_source_groups": [
+              [
+                "round 50 3900.00"
+              ],
               [
                 "H4 swing high 3890.91"
               ]
             ],
-            "backed_by": "1: H4 sw hi",
-            "confluence_labels": 1,
+            "backed_by": "2: 3900, H4 sw hi",
+            "confluence_labels": 2,
             "confluence_types": {
+              "round number": "round 50 3900.00",
               "H4 swing": "H4 swing high 3890.91"
+            },
+            "absorbed": []
+          },
+          {
+            "label": "H4 swing high",
+            "type": "H4 swing",
+            "price": 3890.91,
+            "source": "H4 pivot (5 bars each side) at 2026-11-17 16:00 server, unviolated",
+            "side": "up",
+            "at_price": false,
+            "partial": false,
+            "computed_to_london": null,
+            "touches": null,
+            "distance_usd": 113.5,
+            "distance_scale": 1.843,
+            "within_brief_range": true,
+            "p_reach_from_array": {
+              "hits": 3,
+              "n": 250,
+              "rate": 0.012
+            },
+            "p_reach_unpublished": {
+              "hits": 3,
+              "n": 250,
+              "rate": 0.012
+            },
+            "distance_E": 1.877,
+            "p_reach_E": {
+              "hits": 3,
+              "n": 250,
+              "rate": 0.012
+            },
+            "confluence_sources": 2,
+            "confluence_source_groups": [
+              [
+                "H4 swing high 3890.91"
+              ],
+              [
+                "round 50 3900.00"
+              ]
+            ],
+            "backed_by": "2: H4 sw hi, 3900",
+            "confluence_labels": 2,
+            "confluence_types": {
+              "H4 swing": "H4 swing high 3890.91",
+              "round number": "round 50 3900.00"
             },
             "absorbed": []
           },
@@ -15443,24 +15532,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 77.88,
-            "distance_scale": 1.266,
+            "distance_usd": 72.59,
+            "distance_scale": 1.179,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 12,
+              "hits": 18,
               "n": 250,
-              "rate": 0.048
+              "rate": 0.072
             },
             "p_reach_unpublished": {
-              "hits": 12,
+              "hits": 18,
               "n": 250,
-              "rate": 0.048
+              "rate": 0.072
             },
-            "distance_E": 1.288,
+            "distance_E": 1.201,
             "p_reach_E": {
-              "hits": 14,
+              "hits": 16,
               "n": 250,
-              "rate": 0.056
+              "rate": 0.064
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -15485,24 +15574,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 50.98,
-            "distance_scale": 0.829,
+            "distance_usd": 45.69,
+            "distance_scale": 0.742,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 41,
+              "hits": 55,
               "n": 250,
-              "rate": 0.164
+              "rate": 0.22
             },
             "p_reach_unpublished": {
-              "hits": 41,
+              "hits": 55,
               "n": 250,
-              "rate": 0.164
+              "rate": 0.22
             },
-            "distance_E": 0.843,
+            "distance_E": 0.756,
             "p_reach_E": {
-              "hits": 37,
+              "hits": 49,
               "n": 250,
-              "rate": 0.148
+              "rate": 0.196
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -15554,26 +15643,26 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 24.45,
-            "distance_scale": 0.398,
+            "distance_usd": 19.16,
+            "distance_scale": 0.311,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 129,
+              "hits": 149,
               "n": 250,
-              "rate": 0.516
+              "rate": 0.596
             },
             "p_reach_unpublished": {
-              "hits": 129,
+              "hits": 149,
               "n": 250,
-              "rate": 0.516
+              "rate": 0.596
             },
-            "distance_E": 0.404,
+            "distance_E": 0.317,
             "p_reach_E": {
-              "hits": 127,
+              "hits": 149,
               "n": 250,
-              "rate": 0.508
+              "rate": 0.596
             },
-            "confluence_sources": 3,
+            "confluence_sources": 4,
             "confluence_source_groups": [
               [
                 "prior week high 3796.57"
@@ -15583,14 +15672,18 @@
               ],
               [
                 "prior day high 3801.37"
+              ],
+              [
+                "London morning high 3788.54"
               ]
             ],
-            "backed_by": "3: PW hi, 3800, PD hi",
-            "confluence_labels": 3,
+            "backed_by": "4: PW hi, 3800, PD hi, AM hi",
+            "confluence_labels": 4,
             "confluence_types": {
               "prior week": "prior week high 3796.57",
               "round number": "round 50 3800.00",
-              "prior day": "prior day high 3801.37"
+              "prior day": "prior day high 3801.37",
+              "London morning": "London morning high 3788.54"
             },
             "absorbed": [
               {
@@ -15608,99 +15701,99 @@
             ]
           },
           {
-            "label": "overnight high",
-            "type": "overnight",
-            "price": 3784.45,
-            "source": "overnight Tue 2026-12-08 23:00 -> 07:55 London (partial, as at 07:55)",
+            "label": "London morning high",
+            "type": "London morning",
+            "price": 3788.54,
+            "source": "London morning 2026-12-09 08:00 -> 12:55 (partial, as at 12:55)",
             "side": "up",
             "at_price": false,
             "partial": true,
-            "computed_to_london": "2026-12-09 07:55",
+            "computed_to_london": "2026-12-09 12:55",
             "touches": null,
-            "distance_usd": 12.33,
-            "distance_scale": 0.2,
+            "distance_usd": 11.13,
+            "distance_scale": 0.181,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 186,
+              "hits": 193,
               "n": 250,
-              "rate": 0.744
+              "rate": 0.772
             },
             "p_reach_unpublished": {
-              "hits": 186,
+              "hits": 193,
               "n": 250,
-              "rate": 0.744
+              "rate": 0.772
             },
-            "distance_E": 0.204,
+            "distance_E": 0.184,
             "p_reach_E": {
-              "hits": 185,
+              "hits": 191,
               "n": 250,
-              "rate": 0.74
+              "rate": 0.764
             },
-            "confluence_sources": 1,
+            "confluence_sources": 3,
             "confluence_source_groups": [
               [
-                "overnight high 3784.45"
-              ]
-            ],
-            "backed_by": "1: ON hi",
-            "confluence_labels": 1,
-            "confluence_types": {
-              "overnight": "overnight high 3784.45"
-            },
-            "absorbed": []
-          },
-          {
-            "label": "H1 FVG bearish",
-            "type": "H1 FVG",
-            "price": 3772.91,
-            "source": "H1 fair value gap 3772.91-3776.52, bars 2026-12-09 06:00 -> 2026-12-09 08:00 server, unfilled (part-filled)",
-            "side": "up",
-            "at_price": true,
-            "partial": false,
-            "computed_to_london": null,
-            "touches": null,
-            "distance_usd": 0.79,
-            "distance_scale": 0.013,
-            "within_brief_range": true,
-            "p_reach_from_array": null,
-            "p_reach_unpublished": {
-              "hits": 244,
-              "n": 250,
-              "rate": 0.976
-            },
-            "distance_E": 0.013,
-            "p_reach_E": {
-              "hits": 244,
-              "n": 250,
-              "rate": 0.976
-            },
-            "confluence_sources": 2,
-            "confluence_source_groups": [
-              [
-                "H1 FVG bearish 3772.91"
+                "London morning high 3788.54"
               ],
               [
-                "round 25 3775.00"
+                "overnight high 3784.45"
+              ],
+              [
+                "prior week high 3796.57"
               ]
             ],
-            "backed_by": "2: H1 fvg-, 3775",
-            "confluence_labels": 2,
+            "backed_by": "3: AM hi, ON hi, PW hi",
+            "confluence_labels": 3,
             "confluence_types": {
-              "H1 FVG": "H1 FVG bearish 3772.91",
-              "round number": "round 25 3775.00"
+              "London morning": "London morning high 3788.54",
+              "overnight": "overnight high 3784.45",
+              "prior week": "prior week high 3796.57"
             },
-            "zone_low": 3772.91,
-            "zone_high": 3776.52,
-            "zone_width_usd": 3.61,
-            "formed_server": "2026-12-09 09:00",
             "absorbed": [
               {
-                "label": "round 25",
-                "price": 3775.0,
+                "label": "overnight high",
+                "price": 3784.45,
                 "partial": false,
                 "computed_to_london": null
               }
             ]
+          },
+          {
+            "label": "round 25",
+            "type": "round number",
+            "price": 3775.0,
+            "source": "round number",
+            "side": "down",
+            "at_price": true,
+            "partial": false,
+            "computed_to_london": null,
+            "touches": null,
+            "distance_usd": -2.41,
+            "distance_scale": -0.039,
+            "within_brief_range": true,
+            "p_reach_from_array": null,
+            "p_reach_unpublished": {
+              "hits": 246,
+              "n": 250,
+              "rate": 0.984
+            },
+            "distance_E": -0.04,
+            "p_reach_E": {
+              "hits": 246,
+              "n": 250,
+              "rate": 0.984
+            },
+            "confluence_sources": 1,
+            "confluence_source_groups": [
+              [
+                "round 25 3775.00"
+              ]
+            ],
+            "backed_by": "1: 3775",
+            "confluence_labels": 1,
+            "confluence_types": {
+              "round number": "round 25 3775.00"
+            },
+            "absorbed": []
           },
           {
             "label": "prior day low",
@@ -15712,29 +15805,32 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -17.34,
-            "distance_scale": -0.282,
+            "distance_usd": -22.63,
+            "distance_scale": -0.367,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 177,
+              "hits": 153,
               "n": 250,
-              "rate": 0.708
+              "rate": 0.612
             },
             "p_reach_unpublished": {
-              "hits": 177,
+              "hits": 153,
               "n": 250,
-              "rate": 0.708
+              "rate": 0.612
             },
-            "distance_E": -0.287,
+            "distance_E": -0.374,
             "p_reach_E": {
-              "hits": 175,
+              "hits": 154,
               "n": 250,
-              "rate": 0.7
+              "rate": 0.616
             },
-            "confluence_sources": 3,
+            "confluence_sources": 4,
             "confluence_source_groups": [
               [
                 "prior day low 3754.78"
+              ],
+              [
+                "London morning low 3757.07"
               ],
               [
                 "prior day close 3758.60"
@@ -15743,13 +15839,20 @@
                 "round 50 3750.00"
               ]
             ],
-            "backed_by": "3: PD lo, PD close, 3750",
-            "confluence_labels": 2,
+            "backed_by": "4: PD lo, AM lo, PD close, 3750",
+            "confluence_labels": 3,
             "confluence_types": {
               "prior day": "prior day low 3754.78",
+              "London morning": "London morning low 3757.07",
               "round number": "round 50 3750.00"
             },
             "absorbed": [
+              {
+                "label": "London morning low",
+                "price": 3757.07,
+                "partial": true,
+                "computed_to_london": "2026-12-09 12:55"
+              },
               {
                 "label": "prior day close",
                 "price": 3758.6,
@@ -15768,30 +15871,30 @@
             "label": "overnight low",
             "type": "overnight",
             "price": 3736.57,
-            "source": "overnight Tue 2026-12-08 23:00 -> 07:55 London (partial, as at 07:55)",
+            "source": "overnight Tue 2026-12-08 23:00 -> 08:00 London",
             "side": "down",
             "at_price": false,
-            "partial": true,
-            "computed_to_london": "2026-12-09 07:55",
+            "partial": false,
+            "computed_to_london": null,
             "touches": null,
-            "distance_usd": -35.55,
-            "distance_scale": -0.578,
+            "distance_usd": -40.84,
+            "distance_scale": -0.663,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 105,
+              "hits": 83,
               "n": 250,
-              "rate": 0.42
+              "rate": 0.332
             },
             "p_reach_unpublished": {
-              "hits": 105,
+              "hits": 83,
               "n": 250,
-              "rate": 0.42
+              "rate": 0.332
             },
-            "distance_E": -0.588,
+            "distance_E": -0.675,
             "p_reach_E": {
-              "hits": 107,
+              "hits": 79,
               "n": 250,
-              "rate": 0.428
+              "rate": 0.316
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -15825,24 +15928,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -47.12,
-            "distance_scale": -0.766,
+            "distance_usd": -52.41,
+            "distance_scale": -0.851,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 69,
+              "hits": 61,
               "n": 250,
-              "rate": 0.276
+              "rate": 0.244
             },
             "p_reach_unpublished": {
-              "hits": 69,
+              "hits": 61,
               "n": 250,
-              "rate": 0.276
+              "rate": 0.244
             },
-            "distance_E": -0.779,
+            "distance_E": -0.867,
             "p_reach_E": {
-              "hits": 67,
+              "hits": 56,
               "n": 250,
-              "rate": 0.268
+              "rate": 0.224
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -15867,24 +15970,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -57.08,
-            "distance_scale": -0.928,
+            "distance_usd": -62.37,
+            "distance_scale": -1.013,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 51,
+              "hits": 45,
               "n": 250,
-              "rate": 0.204
+              "rate": 0.18
             },
             "p_reach_unpublished": {
-              "hits": 51,
+              "hits": 45,
               "n": 250,
-              "rate": 0.204
+              "rate": 0.18
             },
-            "distance_E": -0.944,
+            "distance_E": -1.032,
             "p_reach_E": {
-              "hits": 50,
+              "hits": 49,
               "n": 250,
-              "rate": 0.2
+              "rate": 0.196
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -15913,24 +16016,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -65.82,
-            "distance_scale": -1.07,
+            "distance_usd": -71.11,
+            "distance_scale": -1.155,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 42,
+              "hits": 38,
               "n": 250,
-              "rate": 0.168
+              "rate": 0.152
             },
             "p_reach_unpublished": {
-              "hits": 42,
+              "hits": 38,
               "n": 250,
-              "rate": 0.168
+              "rate": 0.152
             },
-            "distance_E": -1.089,
+            "distance_E": -1.176,
             "p_reach_E": {
-              "hits": 45,
+              "hits": 38,
               "n": 250,
-              "rate": 0.18
+              "rate": 0.152
             },
             "confluence_sources": 3,
             "confluence_source_groups": [
@@ -15967,24 +16070,24 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -72.12,
-            "distance_scale": -1.173,
+            "distance_usd": -77.41,
+            "distance_scale": -1.257,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 35,
+              "hits": 29,
               "n": 250,
-              "rate": 0.14
+              "rate": 0.116
             },
             "p_reach_unpublished": {
-              "hits": 35,
+              "hits": 29,
               "n": 250,
-              "rate": 0.14
+              "rate": 0.116
             },
-            "distance_E": -1.193,
+            "distance_E": -1.28,
             "p_reach_E": {
-              "hits": 34,
+              "hits": 27,
               "n": 250,
-              "rate": 0.136
+              "rate": 0.108
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -16004,48 +16107,6 @@
             "absorbed": []
           },
           {
-            "label": "round 50",
-            "type": "round number",
-            "price": 3650.0,
-            "source": "round number",
-            "side": "down",
-            "at_price": false,
-            "partial": false,
-            "computed_to_london": null,
-            "touches": null,
-            "distance_usd": -122.12,
-            "distance_scale": -1.986,
-            "within_brief_range": true,
-            "p_reach_from_array": {
-              "hits": 8,
-              "n": 250,
-              "rate": 0.032
-            },
-            "p_reach_unpublished": {
-              "hits": 8,
-              "n": 250,
-              "rate": 0.032
-            },
-            "distance_E": -2.02,
-            "p_reach_E": {
-              "hits": 9,
-              "n": 250,
-              "rate": 0.036
-            },
-            "confluence_sources": 1,
-            "confluence_source_groups": [
-              [
-                "round 50 3650.00"
-              ]
-            ],
-            "backed_by": "1: 3650",
-            "confluence_labels": 1,
-            "confluence_types": {
-              "round number": "round 50 3650.00"
-            },
-            "absorbed": []
-          },
-          {
             "label": "H4 swing low",
             "type": "H4 swing",
             "price": 3630.63,
@@ -16055,20 +16116,20 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -141.49,
-            "distance_scale": -2.301,
+            "distance_usd": -146.78,
+            "distance_scale": -2.383,
             "within_brief_range": false,
             "p_reach_from_array": {
-              "hits": 8,
+              "hits": 7,
               "n": 250,
-              "rate": 0.032
+              "rate": 0.028
             },
             "p_reach_unpublished": {
-              "hits": 8,
+              "hits": 7,
               "n": 250,
-              "rate": 0.032
+              "rate": 0.028
             },
-            "distance_E": -2.34,
+            "distance_E": -2.428,
             "p_reach_E": {
               "hits": 6,
               "n": 250,
@@ -16109,8 +16170,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -149.87,
-            "distance_scale": -2.437,
+            "distance_usd": -155.16,
+            "distance_scale": -2.519,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 6,
@@ -16122,7 +16183,7 @@
               "n": 250,
               "rate": 0.024
             },
-            "distance_E": -2.479,
+            "distance_E": -2.566,
             "p_reach_E": {
               "hits": 5,
               "n": 250,
@@ -16160,8 +16221,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -201.37,
-            "distance_scale": -3.274,
+            "distance_usd": -206.66,
+            "distance_scale": -3.355,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 1,
@@ -16173,11 +16234,11 @@
               "n": 250,
               "rate": 0.004
             },
-            "distance_E": -3.331,
+            "distance_E": -3.418,
             "p_reach_E": {
-              "hits": 3,
+              "hits": 2,
               "n": 250,
-              "rate": 0.012
+              "rate": 0.008
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -16211,8 +16272,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -220.84,
-            "distance_scale": -3.591,
+            "distance_usd": -226.13,
+            "distance_scale": -3.672,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 1,
@@ -16224,7 +16285,7 @@
               "n": 250,
               "rate": 0.004
             },
-            "distance_E": -3.653,
+            "distance_E": -3.74,
             "p_reach_E": {
               "hits": 2,
               "n": 250,
@@ -16257,8 +16318,8 @@
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -345.55,
-            "distance_scale": -5.619,
+            "distance_usd": -350.84,
+            "distance_scale": -5.696,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16270,7 +16331,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -5.715,
+            "distance_E": -5.803,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -16315,15 +16376,15 @@
             "dropped_for": "20-day low 3426.57",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority 20-day low",
+            "reason": "within 0.1 E ($6.16) of higher-priority 20-day low",
             "type": "prior month",
             "side": "down",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -345.55,
-            "distance_scale": -5.619,
+            "distance_usd": -350.84,
+            "distance_scale": -5.696,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16335,7 +16396,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -5.715,
+            "distance_E": -5.803,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -16364,31 +16425,31 @@
             "dropped_for": "prior week high 3796.57",
             "gap_usd": 4.8,
             "gap_E": 0.078,
-            "reason": "within 0.1 E ($6.15) of higher-priority prior week high",
+            "reason": "within 0.1 E ($6.16) of higher-priority prior week high",
             "type": "prior day",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 29.25,
-            "distance_scale": 0.476,
+            "distance_usd": 23.96,
+            "distance_scale": 0.389,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 105,
+              "hits": 131,
               "n": 250,
-              "rate": 0.42
+              "rate": 0.524
             },
             "p_reach_unpublished": {
-              "hits": 105,
+              "hits": 131,
               "n": 250,
-              "rate": 0.42
+              "rate": 0.524
             },
-            "distance_E": 0.484,
+            "distance_E": 0.396,
             "p_reach_E": {
-              "hits": 99,
+              "hits": 129,
               "n": 250,
-              "rate": 0.396
+              "rate": 0.516
             },
             "confluence_sources": 3,
             "confluence_source_groups": [
@@ -16411,21 +16472,126 @@
             }
           },
           {
+            "label": "London morning low",
+            "price": 3757.07,
+            "source": "London morning 2026-12-09 08:00 -> 12:55 (partial, as at 12:55)",
+            "dropped_for": "prior day low 3754.78",
+            "gap_usd": 2.29,
+            "gap_E": 0.037,
+            "reason": "within 0.1 E ($6.16) of higher-priority prior day low",
+            "type": "London morning",
+            "side": "down",
+            "at_price": false,
+            "partial": true,
+            "computed_to_london": "2026-12-09 12:55",
+            "touches": null,
+            "distance_usd": -20.34,
+            "distance_scale": -0.33,
+            "within_brief_range": true,
+            "p_reach_from_array": {
+              "hits": 165,
+              "n": 250,
+              "rate": 0.66
+            },
+            "p_reach_unpublished": {
+              "hits": 165,
+              "n": 250,
+              "rate": 0.66
+            },
+            "distance_E": -0.336,
+            "p_reach_E": {
+              "hits": 160,
+              "n": 250,
+              "rate": 0.64
+            },
+            "confluence_sources": 4,
+            "confluence_source_groups": [
+              [
+                "London morning low 3757.07"
+              ],
+              [
+                "prior day close 3758.60"
+              ],
+              [
+                "prior day low 3754.78"
+              ],
+              [
+                "round 50 3750.00"
+              ]
+            ],
+            "backed_by": "4: AM lo, PD close, PD lo, 3750",
+            "confluence_labels": 3,
+            "confluence_types": {
+              "London morning": "London morning low 3757.07",
+              "prior day": "prior day close 3758.60",
+              "round number": "round 50 3750.00"
+            }
+          },
+          {
+            "label": "overnight high",
+            "price": 3784.45,
+            "source": "overnight Tue 2026-12-08 23:00 -> 08:00 London",
+            "dropped_for": "London morning high 3788.54",
+            "gap_usd": 4.09,
+            "gap_E": 0.066,
+            "reason": "within 0.1 E ($6.16) of higher-priority London morning high",
+            "type": "overnight",
+            "side": "up",
+            "at_price": false,
+            "partial": false,
+            "computed_to_london": null,
+            "touches": null,
+            "distance_usd": 7.04,
+            "distance_scale": 0.114,
+            "within_brief_range": true,
+            "p_reach_from_array": {
+              "hits": 207,
+              "n": 250,
+              "rate": 0.828
+            },
+            "p_reach_unpublished": {
+              "hits": 207,
+              "n": 250,
+              "rate": 0.828
+            },
+            "distance_E": 0.116,
+            "p_reach_E": {
+              "hits": 206,
+              "n": 250,
+              "rate": 0.824
+            },
+            "confluence_sources": 2,
+            "confluence_source_groups": [
+              [
+                "overnight high 3784.45"
+              ],
+              [
+                "London morning high 3788.54"
+              ]
+            ],
+            "backed_by": "2: ON hi, AM hi",
+            "confluence_labels": 2,
+            "confluence_types": {
+              "overnight": "overnight high 3784.45",
+              "London morning": "London morning high 3788.54"
+            }
+          },
+          {
             "label": "reaction level",
             "price": 4147.31,
             "source": "3 turns 4146.49-4148.54: H4 high 2026-10-22 00:00, H4 high 2026-11-05 04:00, D1 high 2026-11-09 00:00",
             "dropped_for": "prior month high 4148.54",
             "gap_usd": 1.23,
             "gap_E": 0.02,
-            "reason": "within 0.1 E ($6.15) of higher-priority prior month high",
+            "reason": "within 0.1 E ($6.16) of higher-priority prior month high",
             "type": "reaction level",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": 3,
-            "distance_usd": 375.19,
-            "distance_scale": 6.101,
+            "distance_usd": 369.9,
+            "distance_scale": 6.006,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16437,7 +16603,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 6.206,
+            "distance_E": 6.118,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -16472,15 +16638,15 @@
             "dropped_for": "prior month high 4148.54",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority prior month high",
+            "reason": "within 0.1 E ($6.16) of higher-priority prior month high",
             "type": "D1 swing",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 376.42,
-            "distance_scale": 6.121,
+            "distance_usd": 371.13,
+            "distance_scale": 6.026,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16492,7 +16658,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 6.226,
+            "distance_E": 6.138,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -16527,15 +16693,15 @@
             "dropped_for": "reaction level 4218.21",
             "gap_usd": 1.03,
             "gap_E": 0.017,
-            "reason": "within 0.1 E ($6.15) of higher-priority reaction level",
+            "reason": "within 0.1 E ($6.16) of higher-priority reaction level",
             "type": "D1 swing",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 445.06,
-            "distance_scale": 7.237,
+            "distance_usd": 439.77,
+            "distance_scale": 7.14,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16547,7 +16713,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.361,
+            "distance_E": 7.274,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -16581,15 +16747,15 @@
             "dropped_for": "20-day low 3426.57",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority 20-day low",
+            "reason": "within 0.1 E ($6.16) of higher-priority 20-day low",
             "type": "D1 swing",
             "side": "down",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -345.55,
-            "distance_scale": -5.619,
+            "distance_usd": -350.84,
+            "distance_scale": -5.696,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16601,7 +16767,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": -5.715,
+            "distance_E": -5.803,
             "p_reach_E": {
               "hits": 1,
               "n": 250,
@@ -16630,15 +16796,15 @@
             "dropped_for": "reaction level 4199.61",
             "gap_usd": 0.86,
             "gap_E": 0.014,
-            "reason": "within 0.1 E ($6.15) of higher-priority reaction level",
+            "reason": "within 0.1 E ($6.16) of higher-priority reaction level",
             "type": "H4 swing",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 426.63,
-            "distance_scale": 6.937,
+            "distance_usd": 421.34,
+            "distance_scale": 6.841,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16650,7 +16816,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.056,
+            "distance_E": 6.969,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -16678,15 +16844,15 @@
             "dropped_for": "reaction level 4199.61",
             "gap_usd": 0.86,
             "gap_E": 0.014,
-            "reason": "within 0.1 E ($6.15) of higher-priority reaction level",
+            "reason": "within 0.1 E ($6.16) of higher-priority reaction level",
             "type": "H4 swing",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 428.35,
-            "distance_scale": 6.965,
+            "distance_usd": 423.06,
+            "distance_scale": 6.869,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16698,7 +16864,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.085,
+            "distance_E": 6.997,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -16726,15 +16892,15 @@
             "dropped_for": "200-day MA 4321.08",
             "gap_usd": 5.4,
             "gap_E": 0.088,
-            "reason": "within 0.1 E ($6.15) of higher-priority 200-day MA",
+            "reason": "within 0.1 E ($6.16) of higher-priority 200-day MA",
             "type": "H4 swing",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 543.56,
-            "distance_scale": 8.838,
+            "distance_usd": 538.27,
+            "distance_scale": 8.74,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16746,7 +16912,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 8.99,
+            "distance_E": 8.903,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -16779,15 +16945,15 @@
             "dropped_for": "prior week low 3570.75",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority prior week low",
+            "reason": "within 0.1 E ($6.16) of higher-priority prior week low",
             "type": "H4 swing",
             "side": "down",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -201.37,
-            "distance_scale": -3.274,
+            "distance_usd": -206.66,
+            "distance_scale": -3.355,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 1,
@@ -16799,11 +16965,11 @@
               "n": 250,
               "rate": 0.004
             },
-            "distance_E": -3.331,
+            "distance_E": -3.418,
             "p_reach_E": {
-              "hits": 3,
+              "hits": 2,
               "n": 250,
-              "rate": 0.012
+              "rate": 0.008
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -16826,31 +16992,31 @@
             "dropped_for": "H4 swing high 3823.10",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority H4 swing high",
+            "reason": "within 0.1 E ($6.16) of higher-priority H4 swing high",
             "type": "D1 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 50.98,
-            "distance_scale": 0.829,
+            "distance_usd": 45.69,
+            "distance_scale": 0.742,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 41,
+              "hits": 55,
               "n": 250,
-              "rate": 0.164
+              "rate": 0.22
             },
             "p_reach_unpublished": {
-              "hits": 41,
+              "hits": 55,
               "n": 250,
-              "rate": 0.164
+              "rate": 0.22
             },
-            "distance_E": 0.843,
+            "distance_E": 0.756,
             "p_reach_E": {
-              "hits": 37,
+              "hits": 49,
               "n": 250,
-              "rate": 0.148
+              "rate": 0.196
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -16883,15 +17049,15 @@
             "dropped_for": "D1 swing high 4225.41",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority D1 swing high",
+            "reason": "within 0.1 E ($6.16) of higher-priority D1 swing high",
             "type": "D1 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 453.29,
-            "distance_scale": 7.371,
+            "distance_usd": 448.0,
+            "distance_scale": 7.274,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -16903,7 +17069,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.497,
+            "distance_E": 7.41,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -16944,31 +17110,31 @@
             "dropped_for": "overnight low 3736.57",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority overnight low",
+            "reason": "within 0.1 E ($6.16) of higher-priority overnight low",
             "type": "H4 FVG",
             "side": "down",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -35.55,
-            "distance_scale": -0.578,
+            "distance_usd": -40.84,
+            "distance_scale": -0.663,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 105,
+              "hits": 83,
               "n": 250,
-              "rate": 0.42
+              "rate": 0.332
             },
             "p_reach_unpublished": {
-              "hits": 105,
+              "hits": 83,
               "n": 250,
-              "rate": 0.42
+              "rate": 0.332
             },
-            "distance_E": -0.588,
+            "distance_E": -0.675,
             "p_reach_E": {
-              "hits": 107,
+              "hits": 79,
               "n": 250,
-              "rate": 0.428
+              "rate": 0.316
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -16995,27 +17161,27 @@
             "dropped_for": "H4 swing low 3630.63",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority H4 swing low",
+            "reason": "within 0.1 E ($6.16) of higher-priority H4 swing low",
             "type": "H4 FVG",
             "side": "down",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -141.49,
-            "distance_scale": -2.301,
+            "distance_usd": -146.78,
+            "distance_scale": -2.383,
             "within_brief_range": false,
             "p_reach_from_array": {
-              "hits": 8,
+              "hits": 7,
               "n": 250,
-              "rate": 0.032
+              "rate": 0.028
             },
             "p_reach_unpublished": {
-              "hits": 8,
+              "hits": 7,
               "n": 250,
-              "rate": 0.032
+              "rate": 0.028
             },
-            "distance_E": -2.34,
+            "distance_E": -2.428,
             "p_reach_E": {
               "hits": 6,
               "n": 250,
@@ -17049,31 +17215,31 @@
             "dropped_for": "H4 swing high 3823.10",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority H4 swing high",
+            "reason": "within 0.1 E ($6.16) of higher-priority H4 swing high",
             "type": "H4 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 50.98,
-            "distance_scale": 0.829,
+            "distance_usd": 45.69,
+            "distance_scale": 0.742,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 41,
+              "hits": 55,
               "n": 250,
-              "rate": 0.164
+              "rate": 0.22
             },
             "p_reach_unpublished": {
-              "hits": 41,
+              "hits": 55,
               "n": 250,
-              "rate": 0.164
+              "rate": 0.22
             },
-            "distance_E": 0.843,
+            "distance_E": 0.756,
             "p_reach_E": {
-              "hits": 37,
+              "hits": 49,
               "n": 250,
-              "rate": 0.148
+              "rate": 0.196
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -17106,31 +17272,31 @@
             "dropped_for": "D1 FVG bearish 3923.06",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority D1 FVG bearish",
+            "reason": "within 0.1 E ($6.16) of higher-priority D1 FVG bearish",
             "type": "H4 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 150.94,
-            "distance_scale": 2.454,
+            "distance_usd": 145.65,
+            "distance_scale": 2.365,
             "within_brief_range": false,
             "p_reach_from_array": {
-              "hits": 1,
+              "hits": 2,
               "n": 250,
-              "rate": 0.004
+              "rate": 0.008
             },
             "p_reach_unpublished": {
-              "hits": 1,
+              "hits": 2,
               "n": 250,
-              "rate": 0.004
+              "rate": 0.008
             },
-            "distance_E": 2.497,
+            "distance_E": 2.409,
             "p_reach_E": {
-              "hits": 1,
+              "hits": 2,
               "n": 250,
-              "rate": 0.004
+              "rate": 0.008
             },
             "confluence_sources": 1,
             "confluence_source_groups": [
@@ -17157,15 +17323,15 @@
             "dropped_for": "D1 FVG bearish 4000.49",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority D1 FVG bearish",
+            "reason": "within 0.1 E ($6.16) of higher-priority D1 FVG bearish",
             "type": "H4 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 228.37,
-            "distance_scale": 3.713,
+            "distance_usd": 223.08,
+            "distance_scale": 3.622,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -17177,7 +17343,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 3.777,
+            "distance_E": 3.69,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -17208,15 +17374,15 @@
             "dropped_for": "20-day high 4066.92",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority 20-day high",
+            "reason": "within 0.1 E ($6.16) of higher-priority 20-day high",
             "type": "H4 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 294.8,
-            "distance_scale": 4.793,
+            "distance_usd": 289.51,
+            "distance_scale": 4.701,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -17228,7 +17394,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 4.876,
+            "distance_E": 4.788,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -17259,15 +17425,15 @@
             "dropped_for": "H4 swing high 4155.43",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority H4 swing high",
+            "reason": "within 0.1 E ($6.16) of higher-priority H4 swing high",
             "type": "H4 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 383.31,
-            "distance_scale": 6.233,
+            "distance_usd": 378.02,
+            "distance_scale": 6.138,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -17279,7 +17445,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 6.34,
+            "distance_E": 6.252,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -17318,15 +17484,15 @@
             "dropped_for": "D1 swing high 4225.41",
             "gap_usd": 0.0,
             "gap_E": 0.0,
-            "reason": "within 0.1 E ($6.15) of higher-priority D1 swing high",
+            "reason": "within 0.1 E ($6.16) of higher-priority D1 swing high",
             "type": "H4 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 453.29,
-            "distance_scale": 7.371,
+            "distance_usd": 448.0,
+            "distance_scale": 7.274,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -17338,7 +17504,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.497,
+            "distance_E": 7.41,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -17378,16 +17544,16 @@
             "source": "H4 fair value gap 4231.47-4279.50, bars 2026-09-25 20:00 -> 2026-09-28 04:00 server, unfilled",
             "dropped_for": "D1 swing high 4225.41",
             "gap_usd": 6.06,
-            "gap_E": 0.099,
-            "reason": "within 0.1 E ($6.15) of higher-priority D1 swing high",
+            "gap_E": 0.098,
+            "reason": "within 0.1 E ($6.16) of higher-priority D1 swing high",
             "type": "H4 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 459.35,
-            "distance_scale": 7.469,
+            "distance_usd": 454.06,
+            "distance_scale": 7.372,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -17399,7 +17565,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 7.598,
+            "distance_E": 7.51,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -17435,15 +17601,15 @@
             "dropped_for": "200-day MA 4321.08",
             "gap_usd": 0.74,
             "gap_E": 0.012,
-            "reason": "within 0.1 E ($6.15) of higher-priority 200-day MA",
+            "reason": "within 0.1 E ($6.16) of higher-priority 200-day MA",
             "type": "H4 FVG",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 548.22,
-            "distance_scale": 8.914,
+            "distance_usd": 542.93,
+            "distance_scale": 8.815,
             "within_brief_range": false,
             "p_reach_from_array": {
               "hits": 0,
@@ -17455,7 +17621,7 @@
               "n": 250,
               "rate": 0.0
             },
-            "distance_E": 9.067,
+            "distance_E": 8.98,
             "p_reach_E": {
               "hits": 0,
               "n": 250,
@@ -17492,36 +17658,39 @@
             "dropped_for": "prior day low 3754.78",
             "gap_usd": 3.82,
             "gap_E": 0.062,
-            "reason": "within 0.1 E ($6.15) of higher-priority prior day low",
+            "reason": "within 0.1 E ($6.16) of higher-priority prior day low",
             "type": "prior day",
             "side": "down",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -13.52,
-            "distance_scale": -0.22,
+            "distance_usd": -18.81,
+            "distance_scale": -0.305,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 204,
+              "hits": 171,
               "n": 250,
-              "rate": 0.816
+              "rate": 0.684
             },
             "p_reach_unpublished": {
-              "hits": 204,
+              "hits": 171,
               "n": 250,
-              "rate": 0.816
+              "rate": 0.684
             },
-            "distance_E": -0.224,
+            "distance_E": -0.311,
             "p_reach_E": {
-              "hits": 195,
+              "hits": 167,
               "n": 250,
-              "rate": 0.78
+              "rate": 0.668
             },
-            "confluence_sources": 3,
+            "confluence_sources": 4,
             "confluence_source_groups": [
               [
                 "prior day close 3758.60"
+              ],
+              [
+                "London morning low 3757.07"
               ],
               [
                 "prior day low 3754.78"
@@ -17530,10 +17699,11 @@
                 "round 50 3750.00"
               ]
             ],
-            "backed_by": "3: PD close, PD lo, 3750",
-            "confluence_labels": 2,
+            "backed_by": "4: PD close, AM lo, PD lo, 3750",
+            "confluence_labels": 3,
             "confluence_types": {
               "prior day": "prior day close 3758.60",
+              "London morning": "London morning low 3757.07",
               "round number": "round 50 3750.00"
             }
           },
@@ -17544,33 +17714,33 @@
             "dropped_for": "prior day low 3754.78",
             "gap_usd": 4.78,
             "gap_E": 0.078,
-            "reason": "within 0.1 E ($6.15) of higher-priority prior day low",
+            "reason": "within 0.1 E ($6.16) of higher-priority prior day low",
             "type": "round number",
             "side": "down",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": -22.12,
-            "distance_scale": -0.36,
+            "distance_usd": -27.41,
+            "distance_scale": -0.445,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 155,
+              "hits": 136,
               "n": 250,
-              "rate": 0.62
+              "rate": 0.544
             },
             "p_reach_unpublished": {
-              "hits": 155,
+              "hits": 136,
               "n": 250,
-              "rate": 0.62
+              "rate": 0.544
             },
-            "distance_E": -0.366,
+            "distance_E": -0.453,
             "p_reach_E": {
-              "hits": 157,
+              "hits": 136,
               "n": 250,
-              "rate": 0.628
+              "rate": 0.544
             },
-            "confluence_sources": 3,
+            "confluence_sources": 4,
             "confluence_source_groups": [
               [
                 "round 50 3750.00"
@@ -17579,14 +17749,18 @@
                 "prior day low 3754.78"
               ],
               [
+                "London morning low 3757.07"
+              ],
+              [
                 "prior day close 3758.60"
               ]
             ],
-            "backed_by": "3: 3750, PD lo, PD close",
-            "confluence_labels": 2,
+            "backed_by": "4: 3750, PD lo, AM lo, PD close",
+            "confluence_labels": 3,
             "confluence_types": {
               "round number": "round 50 3750.00",
-              "prior day": "prior day low 3754.78"
+              "prior day": "prior day low 3754.78",
+              "London morning": "London morning low 3757.07"
             }
           },
           {
@@ -17596,31 +17770,31 @@
             "dropped_for": "prior week high 3796.57",
             "gap_usd": 3.43,
             "gap_E": 0.056,
-            "reason": "within 0.1 E ($6.15) of higher-priority prior week high",
+            "reason": "within 0.1 E ($6.16) of higher-priority prior week high",
             "type": "round number",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 27.88,
-            "distance_scale": 0.453,
+            "distance_usd": 22.59,
+            "distance_scale": 0.367,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 112,
+              "hits": 140,
               "n": 250,
-              "rate": 0.448
+              "rate": 0.56
             },
             "p_reach_unpublished": {
-              "hits": 112,
+              "hits": 140,
               "n": 250,
-              "rate": 0.448
+              "rate": 0.56
             },
-            "distance_E": 0.461,
+            "distance_E": 0.374,
             "p_reach_E": {
-              "hits": 107,
+              "hits": 138,
               "n": 250,
-              "rate": 0.428
+              "rate": 0.552
             },
             "confluence_sources": 3,
             "confluence_source_groups": [
@@ -17644,81 +17818,36 @@
           },
           {
             "label": "round 25",
-            "price": 3775.0,
-            "source": "round number",
-            "dropped_for": "H1 FVG bearish 3772.91",
-            "gap_usd": 2.09,
-            "gap_E": 0.034,
-            "reason": "within 0.1 E ($6.15) of higher-priority H1 FVG bearish",
-            "type": "round number",
-            "side": "up",
-            "at_price": true,
-            "partial": false,
-            "computed_to_london": null,
-            "touches": null,
-            "distance_usd": 2.88,
-            "distance_scale": 0.047,
-            "within_brief_range": true,
-            "p_reach_from_array": null,
-            "p_reach_unpublished": {
-              "hits": 232,
-              "n": 250,
-              "rate": 0.928
-            },
-            "distance_E": 0.048,
-            "p_reach_E": {
-              "hits": 233,
-              "n": 250,
-              "rate": 0.932
-            },
-            "confluence_sources": 2,
-            "confluence_source_groups": [
-              [
-                "round 25 3775.00"
-              ],
-              [
-                "H1 FVG bearish 3772.91"
-              ]
-            ],
-            "backed_by": "2: 3775, H1 fvg-",
-            "confluence_labels": 2,
-            "confluence_types": {
-              "round number": "round 25 3775.00",
-              "H1 FVG": "H1 FVG bearish 3772.91"
-            }
-          },
-          {
-            "label": "round 25",
             "price": 3825.0,
             "source": "round number",
             "dropped_for": "H4 swing high 3823.10",
             "gap_usd": 1.9,
             "gap_E": 0.031,
-            "reason": "within 0.1 E ($6.15) of higher-priority H4 swing high",
+            "reason": "within 0.1 E ($6.16) of higher-priority H4 swing high",
             "type": "round number",
             "side": "up",
             "at_price": false,
             "partial": false,
             "computed_to_london": null,
             "touches": null,
-            "distance_usd": 52.88,
-            "distance_scale": 0.86,
+            "distance_usd": 47.59,
+            "distance_scale": 0.773,
             "within_brief_range": true,
             "p_reach_from_array": {
-              "hits": 37,
+              "hits": 48,
               "n": 250,
-              "rate": 0.148
+              "rate": 0.192
             },
             "p_reach_unpublished": {
-              "hits": 37,
+              "hits": 48,
               "n": 250,
-              "rate": 0.148
+              "rate": 0.192
             },
-            "distance_E": 0.875,
+            "distance_E": 0.787,
             "p_reach_E": {
-              "hits": 36,
+              "hits": 46,
               "n": 250,
-              "rate": 0.144
+              "rate": 0.184
             },
             "confluence_sources": 2,
             "confluence_source_groups": [
@@ -17813,60 +17942,6 @@
               "text": "Overnight high 3784: if 3790 breaks up\nHeld 63% of 2,035 visits, broke 33%\n73% of past breaks reached 3797 (prior week high 3797)\n50% reached 3803\n28% reached 3812\n17% reached 3821\n7% reached 3836\nBased on 1,928 US breaks up."
             },
             {
-              "label": "prior day low",
-              "price": 3754.78,
-              "direction": "down",
-              "trigger": 3749,
-              "held": {
-                "visits": 1191,
-                "held": 719,
-                "broke": 416,
-                "held_pct": 60,
-                "broke_pct": 35,
-                "level_type": "prior day low",
-                "approach": "from above"
-              },
-              "rungs": [
-                {
-                  "fraction_E": 0.1,
-                  "price": 3743,
-                  "pct": 75.6,
-                  "count": 1514,
-                  "near_level": null
-                },
-                {
-                  "fraction_E": 0.2,
-                  "price": 3737,
-                  "pct": 50.2,
-                  "count": 1005,
-                  "near_level": "overnight low 3737"
-                },
-                {
-                  "fraction_E": 0.35,
-                  "price": 3728,
-                  "pct": 27.9,
-                  "count": 559,
-                  "near_level": null
-                },
-                {
-                  "fraction_E": 0.5,
-                  "price": 3719,
-                  "pct": 15.6,
-                  "count": 313,
-                  "near_level": null
-                },
-                {
-                  "fraction_E": 0.75,
-                  "price": 3703,
-                  "pct": 5.9,
-                  "count": 119,
-                  "near_level": null
-                }
-              ],
-              "based_on_breaks": 2002,
-              "text": "Prior day low 3755: if 3749 breaks down\nHeld 60% of 1,191 visits, broke 35%\n76% of past breaks reached 3743\n50% reached 3737 (overnight low 3737)\n28% reached 3728\n16% reached 3719\n6% reached 3703\nBased on 2,002 US breaks down."
-            },
-            {
               "label": "prior week high",
               "price": 3796.57,
               "direction": "up",
@@ -17919,6 +17994,60 @@
               ],
               "based_on_breaks": 1928,
               "text": "Prior week high 3797: if 3803 breaks up\nHeld 63% of 435 visits, broke 32%\n73% of past breaks reached 3809\n50% reached 3815\n28% reached 3824\n17% reached 3833\n7% reached 3848\nBased on 1,928 US breaks up."
+            },
+            {
+              "label": "prior day low",
+              "price": 3754.78,
+              "direction": "down",
+              "trigger": 3749,
+              "held": {
+                "visits": 1191,
+                "held": 719,
+                "broke": 416,
+                "held_pct": 60,
+                "broke_pct": 35,
+                "level_type": "prior day low",
+                "approach": "from above"
+              },
+              "rungs": [
+                {
+                  "fraction_E": 0.1,
+                  "price": 3743,
+                  "pct": 75.6,
+                  "count": 1514,
+                  "near_level": null
+                },
+                {
+                  "fraction_E": 0.2,
+                  "price": 3737,
+                  "pct": 50.2,
+                  "count": 1005,
+                  "near_level": "overnight low 3737"
+                },
+                {
+                  "fraction_E": 0.35,
+                  "price": 3728,
+                  "pct": 27.9,
+                  "count": 559,
+                  "near_level": null
+                },
+                {
+                  "fraction_E": 0.5,
+                  "price": 3719,
+                  "pct": 15.6,
+                  "count": 313,
+                  "near_level": null
+                },
+                {
+                  "fraction_E": 0.75,
+                  "price": 3703,
+                  "pct": 5.9,
+                  "count": 119,
+                  "near_level": null
+                }
+              ],
+              "based_on_breaks": 2002,
+              "text": "Prior day low 3755: if 3749 breaks down\nHeld 60% of 1,191 visits, broke 35%\n76% of past breaks reached 3743\n50% reached 3737 (overnight low 3737)\n28% reached 3728\n16% reached 3719\n6% reached 3703\nBased on 2,002 US breaks down."
             },
             {
               "label": "overnight low",
@@ -18005,13 +18134,13 @@
     "note": "The ruler (scale_usd = the published expected range) is the walk-forward implied-vol range x the tier-1 release ratio; the calibrated 20-day E (E_usd) is a shadow, and the fallback when implied vol is unavailable, more than 3 US closes stale, or its history is short (scale_used / status).",
     "gvz_availability": {
       "cboe": {
-        "fetched_utc": "2026-12-09T07:52:21+00:00",
+        "fetched_utc": "2026-12-09T12:52:02+00:00",
         "latest_date": "2026-12-08",
         "latest_value": 29.64,
         "error": null
       },
       "fred": {
-        "fetched_utc": "2026-12-09T07:52:22+00:00",
+        "fetched_utc": "2026-12-09T12:52:02+00:00",
         "latest_date": "2026-12-07",
         "latest_value": 30.28,
         "error": null
@@ -18020,10 +18149,10 @@
     "windows": {
       "london_0800_1300": {
         "for_session": "2026-12-09",
-        "usd": 26.48,
+        "usd": 26.53,
         "scale_used": "IV",
         "status": "ok",
-        "unadjusted_usd": 29.95,
+        "unadjusted_usd": 30.0,
         "release": {
           "class": "t1_out",
           "releases": "FOMC decision 19:00 (t1)",
@@ -18067,8 +18196,8 @@
           "gvz_closes_behind": 0,
           "iv_share": 0.1646,
           "iv_k": 0.6568,
-          "iv_raw_usd": 45.6,
-          "iv_forecast_usd": 29.95,
+          "iv_raw_usd": 45.67,
+          "iv_forecast_usd": 30.0,
           "iv_status": "ok"
         },
         "E_usd": 30.14,
@@ -18077,10 +18206,10 @@
       },
       "us_1300_2000": {
         "for_session": "2026-12-09",
-        "usd": 61.5,
+        "usd": 61.59,
         "scale_used": "IV",
         "status": "ok",
-        "unadjusted_usd": 55.01,
+        "unadjusted_usd": 55.09,
         "release": {
           "class": "t1_in",
           "releases": "FOMC decision 19:00 (t1)",
@@ -18124,8 +18253,8 @@
           "gvz_closes_behind": 0,
           "iv_share": 0.4232,
           "iv_k": 0.7523,
-          "iv_raw_usd": 73.12,
-          "iv_forecast_usd": 55.01,
+          "iv_raw_usd": 73.22,
+          "iv_forecast_usd": 55.09,
           "iv_status": "ok"
         },
         "E_usd": 60.46,
@@ -18142,10 +18271,10 @@
       "leans": "forward/v4/leans.csv"
     },
     "run_type_this_run": "scheduled",
-    "forecasts_appended_this_run": 117,
-    "leans_appended_this_run": 2,
-    "outcomes_appended_this_run": 174,
-    "forecast_rows_total": 6558,
+    "forecasts_appended_this_run": 62,
+    "leans_appended_this_run": 1,
+    "outcomes_appended_this_run": 0,
+    "forecast_rows_total": 6620,
     "outcome_rows_total": 6441,
     "completed_sessions": 35,
     "completed_by_window": {
@@ -18154,7 +18283,7 @@
     },
     "completed_sessions_any_run": 35,
     "rows_by_run_type": {
-      "scheduled": 5961,
+      "scheduled": 6023,
       "manual": 597
     },
     "run_type_rule": "completed_sessions counts scheduled runs only (Task Scheduler time trigger); manual runs are logged with run_type=manual and must be excluded from any analysis of the record.",
@@ -18194,16 +18323,16 @@
   "chart_outputs": {
     "mql5_script": "chart/GoldStatsLevels.mq5 (private repo)",
     "png": "gold_levels.png (public repo)",
-    "as_of_london": "2026-12-09 07:55"
+    "as_of_london": "2026-12-09 12:55"
   },
   "dollar": {
     "index": "MT5-built dollar index (ICE DXY formula on Vantage EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF)",
-    "level": 104.729,
-    "as_of_date": "2026-12-08",
-    "prior_close": 104.65,
-    "prior_close_date": "2026-12-07",
-    "change": 0.078,
-    "change_pct": 0.075,
+    "level": 104.704,
+    "as_of_date": "2026-12-09",
+    "prior_close": 104.735,
+    "prior_close_date": "2026-12-08",
+    "change": -0.031,
+    "change_pct": -0.03,
     "relationship_250d": {
       "r2": 0.192,
       "t": -7.68,
@@ -18211,7 +18340,7 @@
       "to": "2026-12-01",
       "sign": "opposite"
     },
-    "line": "Dollar index 104.73, +0.08 (+0.07%) on the day. Over the last 250 days gold has tended to move the opposite way to the dollar, but loosely: the dollar accounts for about 19% of gold's day-to-day movement. Context only, not a guide to today's gold move.",
+    "line": "Dollar index 104.70, -0.03 (-0.03%) on the day. Over the last 250 days gold has tended to move the opposite way to the dollar, but loosely: the dollar accounts for about 19% of gold's day-to-day movement. Context only, not a guide to today's gold move.",
     "usage": "Publish the dollar index level and its change, and the relationship as context only. Never convert the dollar's move into a gold figure: no per-session dollar amount for gold (for example 'worth about $0.40 of gold'). The 250-day relationship is an average and does not apply to one session."
   },
   "brief_breaks": {
@@ -18226,7 +18355,7 @@
             "level_price": 3784.45,
             "trigger": 3787,
             "direction": "up",
-            "text": "Overnight high 3784: if 3787 breaks up\nHeld 60% of 1,941 visits, broke 35%\n72% of past breaks reached 3790\n48% reached 3793\n27% reached 3798\n15% reached 3803 (prior day high 3801)\n5% reached 3810\nBased on 1,770 London breaks up.",
+            "text": "Overnight high 3784: if 3787 breaks up\nHeld 60% of 1,941 visits, broke 35%\n72% of past breaks reached 3790\n48% reached 3793\n27% reached 3798 (prior week high 3797)\n15% reached 3803 (prior day high 3801)\n5% reached 3810\nBased on 1,770 London breaks up.",
             "held": {
               "visits": 1941,
               "held": 1166,
@@ -18256,7 +18385,7 @@
                 "price": 3798,
                 "pct": 27.0,
                 "count": 478,
-                "near_level": null
+                "near_level": "prior week high 3797"
               },
               {
                 "fraction_E": 0.5,
@@ -18328,6 +18457,60 @@
               }
             ],
             "based_on_breaks": 1716
+          },
+          {
+            "level": "prior week high",
+            "level_price": 3796.57,
+            "trigger": 3800,
+            "direction": "up",
+            "text": "Prior week high 3797: if 3800 breaks up\nHeld 63% of 239 visits, broke 28%\n72% of past breaks reached 3803 (prior day high 3801)\n48% reached 3806\n27% reached 3810\n15% reached 3815\n5% reached 3822\nBased on 1,770 London breaks up.",
+            "held": {
+              "visits": 239,
+              "held": 151,
+              "broke": 68,
+              "held_pct": 63,
+              "broke_pct": 28,
+              "level_type": "prior week high",
+              "approach": "from below"
+            },
+            "rungs": [
+              {
+                "fraction_E": 0.1,
+                "price": 3803,
+                "pct": 71.8,
+                "count": 1271,
+                "near_level": "prior day high 3801"
+              },
+              {
+                "fraction_E": 0.2,
+                "price": 3806,
+                "pct": 48.1,
+                "count": 852,
+                "near_level": null
+              },
+              {
+                "fraction_E": 0.35,
+                "price": 3810,
+                "pct": 27.0,
+                "count": 478,
+                "near_level": null
+              },
+              {
+                "fraction_E": 0.5,
+                "price": 3815,
+                "pct": 14.6,
+                "count": 258,
+                "near_level": null
+              },
+              {
+                "fraction_E": 0.75,
+                "price": 3822,
+                "pct": 4.7,
+                "count": 84,
+                "near_level": null
+              }
+            ],
+            "based_on_breaks": 1770
           },
           {
             "level": "prior day low",
@@ -18552,60 +18735,6 @@
             "based_on_breaks": 1928
           },
           {
-            "level": "prior day low",
-            "level_price": 3754.78,
-            "trigger": 3749,
-            "direction": "down",
-            "text": "Prior day low 3755: if 3749 breaks down\nHeld 60% of 1,191 visits, broke 35%\n76% of past breaks reached 3743\n50% reached 3737 (overnight low 3737)\n28% reached 3728\n16% reached 3719\n6% reached 3703\nBased on 2,002 US breaks down.",
-            "held": {
-              "visits": 1191,
-              "held": 719,
-              "broke": 416,
-              "held_pct": 60,
-              "broke_pct": 35,
-              "level_type": "prior day low",
-              "approach": "from above"
-            },
-            "rungs": [
-              {
-                "fraction_E": 0.1,
-                "price": 3743,
-                "pct": 75.6,
-                "count": 1514,
-                "near_level": null
-              },
-              {
-                "fraction_E": 0.2,
-                "price": 3737,
-                "pct": 50.2,
-                "count": 1005,
-                "near_level": "overnight low 3737"
-              },
-              {
-                "fraction_E": 0.35,
-                "price": 3728,
-                "pct": 27.9,
-                "count": 559,
-                "near_level": null
-              },
-              {
-                "fraction_E": 0.5,
-                "price": 3719,
-                "pct": 15.6,
-                "count": 313,
-                "near_level": null
-              },
-              {
-                "fraction_E": 0.75,
-                "price": 3703,
-                "pct": 5.9,
-                "count": 119,
-                "near_level": null
-              }
-            ],
-            "based_on_breaks": 2002
-          },
-          {
             "level": "prior week high",
             "level_price": 3796.57,
             "trigger": 3803,
@@ -18658,6 +18787,60 @@
               }
             ],
             "based_on_breaks": 1928
+          },
+          {
+            "level": "prior day low",
+            "level_price": 3754.78,
+            "trigger": 3749,
+            "direction": "down",
+            "text": "Prior day low 3755: if 3749 breaks down\nHeld 60% of 1,191 visits, broke 35%\n76% of past breaks reached 3743\n50% reached 3737 (overnight low 3737)\n28% reached 3728\n16% reached 3719\n6% reached 3703\nBased on 2,002 US breaks down.",
+            "held": {
+              "visits": 1191,
+              "held": 719,
+              "broke": 416,
+              "held_pct": 60,
+              "broke_pct": 35,
+              "level_type": "prior day low",
+              "approach": "from above"
+            },
+            "rungs": [
+              {
+                "fraction_E": 0.1,
+                "price": 3743,
+                "pct": 75.6,
+                "count": 1514,
+                "near_level": null
+              },
+              {
+                "fraction_E": 0.2,
+                "price": 3737,
+                "pct": 50.2,
+                "count": 1005,
+                "near_level": "overnight low 3737"
+              },
+              {
+                "fraction_E": 0.35,
+                "price": 3728,
+                "pct": 27.9,
+                "count": 559,
+                "near_level": null
+              },
+              {
+                "fraction_E": 0.5,
+                "price": 3719,
+                "pct": 15.6,
+                "count": 313,
+                "near_level": null
+              },
+              {
+                "fraction_E": 0.75,
+                "price": 3703,
+                "pct": 5.9,
+                "count": 119,
+                "near_level": null
+              }
+            ],
+            "based_on_breaks": 2002
           },
           {
             "level": "overnight low",
@@ -18731,8 +18914,8 @@
         "inputs": {
           "rsi_D1": 47.6,
           "rsi_D1_pct": 54.0,
-          "ma200_distance_E": 18.214,
-          "ma200_pct": 88.4
+          "ma200_distance_E": 18.307,
+          "ma200_pct": 88.8
         }
       },
       "us_1300_2000": {
@@ -18745,8 +18928,8 @@
         "inputs": {
           "rsi_D1": 47.6,
           "rsi_D1_pct": 53.2,
-          "ma200_distance_E": 9.08,
-          "ma200_pct": 86.8
+          "ma200_distance_E": 8.992,
+          "ma200_pct": 86.4
         }
       }
     }
@@ -19046,29 +19229,29 @@
     "windows": {
       "london_0800_1300": {
         "even_odds_band": {
-          "anchor": 3772.12,
+          "anchor": 3769.32,
           "up_distance_ranges": 0.4007,
           "down_distance_ranges": 0.4806,
-          "up_price": 3782.73,
-          "down_price": 3759.39,
-          "up_usd": 10.61,
-          "down_usd": 12.73,
+          "up_price": 3779.95,
+          "down_price": 3756.57,
+          "up_usd": 10.63,
+          "down_usd": 12.75,
           "skew": "down",
           "skew_usd": 2.12,
           "definition": "50% reach point of each excursion array (its median) x the published expected range, from the anchor",
-          "anchor_source": "latest price 2026-12-09 07:50 (window not open yet)"
+          "anchor_source": "window open 08:00"
         },
         "first_level": {
           "status": "ok",
           "above": "overnight high 3784",
           "below": "prior day close 3759",
-          "distance_up_usd": 12.33,
-          "distance_down_usd": 13.52,
-          "nearer": "above",
-          "nearer_first": 18,
-          "similar_sessions": 33,
+          "distance_up_usd": 15.13,
+          "distance_down_usd": 10.72,
+          "nearer": "below",
+          "nearer_first": 23,
+          "similar_sessions": 36,
           "sessions": 250,
-          "line": "First level: the nearest shown levels are overnight high 3784 above ($12 away) and prior day close 3759 below ($14 away). In the last 250 sessions, when the two distances were split like this, the nearer level (above) was reached first in 18 of 33 (55%)."
+          "line": "First level: the nearest shown levels are overnight high 3784 above ($15 away) and prior day close 3759 below ($11 away). In the last 250 sessions, when the two distances were split like this, the nearer level (below) was reached first in 23 of 36 (64%)."
         },
         "confluence": {
           "imbalance": -1,
@@ -19081,25 +19264,25 @@
         "inputs": {
           "rsi_D1": 47.6126,
           "rsi_H4": 54.6317,
-          "rsi_H1": 44.8035,
-          "ma_d_D120": -1.8938,
-          "ma_d_D150": 5.5901,
-          "ma_d_D1200": 18.2137,
-          "ma_d_H420": -0.7145,
-          "ma_d_H120": -0.1719,
-          "pos": 0.5396,
+          "rsi_H1": 51.2929,
+          "ma_d_D120": -1.8009,
+          "ma_d_D150": 5.683,
+          "ma_d_D1200": 18.3066,
+          "ma_d_H420": -0.6216,
+          "ma_d_H120": -0.0988,
+          "pos": 0.5353,
           "conf": -1.0
         },
         "percentiles_vs_trailing": {
           "rsi_D1": 54.0,
           "rsi_H4": 64.0,
-          "rsi_H1": 32.4,
+          "rsi_H1": 56.8,
           "conf": 32.1,
-          "ma_d_D1200": 88.4,
-          "ma_d_D150": 63.6,
-          "ma_d_D120": 28.8,
-          "ma_d_H420": 33.2,
-          "ma_d_H120": 44.0
+          "ma_d_D1200": 88.8,
+          "ma_d_D150": 64.0,
+          "ma_d_D120": 30.8,
+          "ma_d_H420": 35.2,
+          "ma_d_H120": 46.4
         },
         "active_bands": {
           "RSI D1 own deciles|decile 6": {
@@ -19118,11 +19301,11 @@
             ],
             "in_range": true
           },
-          "RSI H1 own deciles|decile 4": {
-            "reading": 44.8035,
+          "RSI H1 own deciles|decile 6": {
+            "reading": 51.2929,
             "measured_range": [
-              42.7201,
-              50.7289
+              49.4289,
+              56.1132
             ],
             "in_range": true
           }
@@ -19130,29 +19313,29 @@
       },
       "us_1300_2000": {
         "even_odds_band": {
-          "anchor": 3772.12,
+          "anchor": 3777.41,
           "up_distance_ranges": 0.4176,
           "down_distance_ranges": 0.5029,
-          "up_price": 3797.81,
-          "down_price": 3741.19,
-          "up_usd": 25.69,
-          "down_usd": 30.93,
+          "up_price": 3803.13,
+          "down_price": 3746.44,
+          "up_usd": 25.72,
+          "down_usd": 30.97,
           "skew": "down",
-          "skew_usd": 5.24,
+          "skew_usd": 5.25,
           "definition": "50% reach point of each excursion array (its median) x the published expected range, from the anchor",
-          "anchor_source": "latest price 2026-12-09 07:50 (window not open yet)"
+          "anchor_source": "latest price 2026-12-09 12:50 (window not open yet)"
         },
         "first_level": {
           "status": "ok",
           "above": "overnight high 3784",
           "below": "prior day low 3755",
-          "distance_up_usd": 12.33,
-          "distance_down_usd": 17.34,
+          "distance_up_usd": 7.04,
+          "distance_down_usd": 22.63,
           "nearer": "above",
-          "nearer_first": 32,
-          "similar_sessions": 49,
+          "nearer_first": 22,
+          "similar_sessions": 29,
           "sessions": 250,
-          "line": "First level: the nearest shown levels are overnight high 3784 above ($12 away) and prior day low 3755 below ($17 away). In the last 250 sessions, when the two distances were split like this, the nearer level (above) was reached first in 32 of 49 (65%)."
+          "line": "First level: the nearest shown levels are overnight high 3784 above ($7 away) and prior day low 3755 below ($23 away). In the last 250 sessions, when the two distances were split like this, the nearer level (above) was reached first in 22 of 29 (76%)."
         },
         "confluence": {
           "imbalance": 2,
@@ -19164,26 +19347,26 @@
         },
         "inputs": {
           "rsi_D1": 47.6126,
-          "rsi_H4": 54.6317,
-          "rsi_H1": 44.8035,
-          "ma_d_D120": -0.9441,
-          "ma_d_D150": 2.7867,
-          "ma_d_D1200": 9.0797,
-          "ma_d_H420": -0.3562,
-          "ma_d_H120": -0.0857,
-          "pos": 0.5396,
+          "rsi_H4": 59.6664,
+          "rsi_H1": 53.7379,
+          "ma_d_D120": -1.0316,
+          "ma_d_D150": 2.6992,
+          "ma_d_D1200": 8.9922,
+          "ma_d_H420": -0.4026,
+          "ma_d_H120": -0.1763,
+          "pos": 0.5479,
           "conf": 2.0
         },
         "percentiles_vs_trailing": {
           "rsi_D1": 53.2,
-          "rsi_H4": 66.8,
-          "rsi_H1": 29.2,
+          "rsi_H4": 80.0,
+          "rsi_H1": 60.0,
           "conf": 76.6,
-          "ma_d_D1200": 86.8,
-          "ma_d_D150": 57.2,
-          "ma_d_D120": 31.2,
-          "ma_d_H420": 32.8,
-          "ma_d_H120": 46.4
+          "ma_d_D1200": 86.4,
+          "ma_d_D150": 56.0,
+          "ma_d_D120": 29.2,
+          "ma_d_H420": 31.2,
+          "ma_d_H120": 38.0
         },
         "active_bands": {
           "RSI D1 own deciles|decile 6": {
@@ -19194,19 +19377,19 @@
             ],
             "in_range": false
           },
-          "RSI H4 own deciles|decile 7": {
-            "reading": 54.6317,
+          "RSI H4 own deciles|decile 9": {
+            "reading": 59.6664,
             "measured_range": [
-              52.5016,
-              63.0234
+              59.8888,
+              72.4758
             ],
-            "in_range": true
+            "in_range": false
           },
-          "RSI H1 own deciles|decile 3": {
-            "reading": 44.8035,
+          "RSI H1 own deciles|decile 7": {
+            "reading": 53.7379,
             "measured_range": [
-              39.5524,
-              48.6844
+              53.4656,
+              59.7758
             ],
             "in_range": true
           }
@@ -19218,13 +19401,13 @@
     "usage": "After each window's levels table, print that window's lines below verbatim. They describe the published arrays and measured rates; never turn them into a forecast, a trade call or a lean.",
     "windows": {
       "london_0800_1300": [
-        "Even odds: half of past sessions went at least $13 below 3772 (to 3759) and half at least $11 above it (to 3783). The lower side is $2 wider.",
-        "First level: the nearest shown levels are overnight high 3784 above ($12 away) and prior day close 3759 below ($14 away). In the last 250 sessions, when the two distances were split like this, the nearer level (above) was reached first in 18 of 33 (55%).",
+        "Even odds: half of past sessions went at least $13 below 3769 (to 3757) and half at least $11 above it (to 3780). The lower side is $2 wider.",
+        "First level: the nearest shown levels are overnight high 3784 above ($15 away) and prior day close 3759 below ($11 away). In the last 250 sessions, when the two distances were split like this, the nearer level (below) was reached first in 23 of 36 (64%).",
         "Volatility: nothing in today's readings has gone with wider-than-expected sessions."
       ],
       "us_1300_2000": [
-        "Even odds: half of past sessions went at least $31 below 3772 (to 3741) and half at least $26 above it (to 3798). The lower side is $5 wider.",
-        "First level: the nearest shown levels are overnight high 3784 above ($12 away) and prior day low 3755 below ($17 away). In the last 250 sessions, when the two distances were split like this, the nearer level (above) was reached first in 32 of 49 (65%).",
+        "Even odds: half of past sessions went at least $31 below 3777 (to 3746) and half at least $26 above it (to 3803). The lower side is $5 wider.",
+        "First level: the nearest shown levels are overnight high 3784 above ($7 away) and prior day low 3755 below ($23 away). In the last 250 sessions, when the two distances were split like this, the nearer level (above) was reached first in 22 of 29 (76%).",
         "Volatility: nothing in today's readings has gone with wider-than-expected sessions."
       ]
     }
@@ -19235,9 +19418,9 @@
       "london_0800_1300": {
         "window": "London",
         "pre_session_uk": "23:00-08:00",
-        "pre_session_status": "in progress",
-        "pre_session_through_london": "07:55",
-        "forecast_usd": 26.48,
+        "pre_session_status": "complete",
+        "pre_session_through_london": "08:00",
+        "forecast_usd": 26.53,
         "status": "ok",
         "gold_ratio": 0.698,
         "dollar_ratio": 0.836,
@@ -19245,30 +19428,42 @@
         "dollar_busy": false,
         "state": "neither",
         "multiplier": 0.94,
-        "adjusted_usd": 24.89,
-        "session_open_price": 3772.12,
-        "session_open_source": "latest price 2026-12-09 07:50 (window not open yet)",
-        "adjusted_low": 3760,
-        "adjusted_high": 3785,
+        "adjusted_usd": 24.94,
+        "session_open_price": 3769.32,
+        "session_open_source": "window open 08:00",
+        "adjusted_low": 3757,
+        "adjusted_high": 3782,
         "past_sessions_like_this": 881,
         "past_beat_forecast_pct": 44,
-        "line": "Before the open: neither gold nor the dollar was busier than usual. In 881 past London sessions like this the range beat the forecast 44% of the time. Adjusted range $25 (forecast $26)."
+        "line": "Before the open: neither gold nor the dollar was busier than usual. In 881 past London sessions like this the range beat the forecast 44% of the time. Adjusted range $25 (forecast $27)."
       },
       "us_1300_2000": {
         "window": "New York",
         "pre_session_uk": "08:00-13:00",
-        "pre_session_status": "not started",
-        "pre_session_through_london": null,
-        "forecast_usd": 61.5,
-        "status": "pending",
-        "line": null,
-        "note": "pre-session window not started yet"
+        "pre_session_status": "in progress",
+        "pre_session_through_london": "12:55",
+        "forecast_usd": 61.59,
+        "status": "ok",
+        "gold_ratio": 0.881,
+        "dollar_ratio": 0.59,
+        "gold_busy": false,
+        "dollar_busy": false,
+        "state": "neither",
+        "multiplier": 0.97,
+        "adjusted_usd": 59.74,
+        "session_open_price": 3777.41,
+        "session_open_source": "latest price 2026-12-09 12:50 (window not open yet)",
+        "adjusted_low": 3748,
+        "adjusted_high": 3807,
+        "past_sessions_like_this": 817,
+        "past_beat_forecast_pct": 47,
+        "line": "Before the open: neither gold nor the dollar was busier than usual. In 817 past New York sessions like this the range beat the forecast 47% of the time. Adjusted range $60 (forecast $62)."
       }
     }
   },
   "oil_regime": {
     "share_opposite": 0.5904,
-    "hours": 2583,
+    "hours": 2588,
     "state": "against gold",
     "trading_days": 120,
     "from": "2026-06-26",
@@ -19281,15 +19476,15 @@
       "london_0800_1300": {
         "window": "London",
         "pre_session_uk": "23:00-08:00",
-        "pre_session_status": "in progress",
-        "pre_session_through_london": "07:55",
+        "pre_session_status": "complete",
+        "pre_session_through_london": "08:00",
         "history_from": "2019-12-18",
         "status": "ok",
         "inputs": {
           "moves_log": {
-            "gold": 0.00365,
-            "dollar": 0.00037,
-            "oil": 0.0038
+            "gold": 0.00291,
+            "dollar": 0.00036,
+            "oil": 0.00522
           },
           "cutoffs_log": {
             "gold": {
@@ -19318,13 +19513,39 @@
       "us_1300_2000": {
         "window": "New York",
         "pre_session_uk": "08:00-13:00",
-        "pre_session_status": "not started",
-        "pre_session_through_london": null,
+        "pre_session_status": "in progress",
+        "pre_session_through_london": "12:55",
         "history_from": "2019-12-18",
-        "status": "pending",
+        "status": "ok",
+        "inputs": {
+          "moves_log": {
+            "gold": 0.00214,
+            "dollar": -0.00085,
+            "oil": -0.00208
+          },
+          "cutoffs_log": {
+            "gold": {
+              "q10": -0.0059,
+              "q25": -0.00242,
+              "q75": 0.00274,
+              "q90": 0.00599
+            },
+            "dollar": {
+              "q10": -0.00165,
+              "q25": -0.00072,
+              "q75": 0.001,
+              "q90": 0.00165
+            },
+            "oil": {
+              "q10": -0.01825,
+              "q25": -0.00697,
+              "q75": 0.01213,
+              "q90": 0.01942
+            }
+          }
+        },
         "active": [],
-        "line": null,
-        "note": "pre-session window not started yet"
+        "line": "Direction lean: no pre-open signal today."
       }
     }
   }
