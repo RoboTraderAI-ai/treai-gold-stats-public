@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T06:52:14+00:00",
+  "generated_utc": "2026-12-25T19:52:39+00:00",
   "price": {
     "status": "ok",
     "source": "Vantage MT5 XAUUSD",
@@ -12,9 +12,9 @@
     "quote_london": "2026-12-24 18:44:59",
     "server_offset_h": 2,
     "server_offset_source": "empirical weekly offset from the M5 daily break (UTC+2 on EST, UTC+3 on EDT)",
-    "live_clock_offset_h": -10.12,
-    "read_at_utc": "2026-12-25T06:52:05+00:00",
-    "quote_age_at_read_s": 43625.8,
+    "live_clock_offset_h": -23.12,
+    "read_at_utc": "2026-12-25T19:52:29+00:00",
+    "quote_age_at_read_s": 90449.4,
     "stale_after_minutes": 15,
     "usage": "Use mid as the gold price. Its age = brief time - quote_utc; if over 15 minutes, state the age. Fall back to a web spot price only if this file is stale (generated_utc more than 60 minutes old, or quote_utc more than 60 minutes old on a weekday market session) or the run failed (file missing or unreadable), and say which source the brief used."
   },
@@ -29,13 +29,14 @@
       "XAUUSD",
       "XAUUSD Dukascopy",
       "XAUUSD.crp",
-      "XAUUSD247"
+      "XAUUSD247",
+      "XAUUSD_FTMO45"
     ],
     "digits": 2,
     "symbol_path": "Gold\\XAUUSD",
     "live_clock": {
       "tick_server_epoch": 1798145099,
-      "local_utc_epoch": 1798181523
+      "local_utc_epoch": 1798228346
     },
     "m5_bars": 566257,
     "m5_first": "2019-01-02 01:00:00",
@@ -17300,13 +17301,13 @@
     "note": "The ruler (scale_usd = the published expected range) is the walk-forward implied-vol range x the tier-1 release ratio; the calibrated 20-day E (E_usd) is a shadow, and the fallback when implied vol is unavailable, more than 3 US closes stale, or its history is short (scale_used / status).",
     "gvz_availability": {
       "cboe": {
-        "fetched_utc": "2026-12-25T06:52:02+00:00",
+        "fetched_utc": "2026-12-25T19:52:25+00:00",
         "latest_date": "2026-12-24",
         "latest_value": 25.59,
         "error": null
       },
       "fred": {
-        "fetched_utc": "2026-12-25T06:52:03+00:00",
+        "fetched_utc": "2026-12-25T19:52:26+00:00",
         "latest_date": "2026-12-23",
         "latest_value": 26.96,
         "error": null
@@ -17493,12 +17494,12 @@
   },
   "dollar": {
     "index": "MT5-built dollar index (ICE DXY formula on Vantage EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF)",
-    "level": 106.125,
+    "level": 106.126,
     "as_of_date": "2026-12-24",
     "prior_close": 106.337,
     "prior_close_date": "2026-12-23",
     "change": -0.212,
-    "change_pct": -0.2,
+    "change_pct": -0.199,
     "relationship_250d": {
       "r2": 0.208,
       "t": -8.08,
