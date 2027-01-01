@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T06:52:48+00:00",
+  "generated_utc": "2027-01-01T19:52:14+00:00",
   "price": {
     "status": "ok",
     "source": "Vantage MT5 XAUUSD",
@@ -12,9 +12,9 @@
     "quote_london": "2026-12-31 21:57:59",
     "server_offset_h": 2,
     "server_offset_source": "empirical weekly offset from the M5 daily break (UTC+2 on EST, UTC+3 on EDT)",
-    "live_clock_offset_h": -6.91,
-    "read_at_utc": "2027-01-01T06:52:38+00:00",
-    "quote_age_at_read_s": 32078.9,
+    "live_clock_offset_h": -19.9,
+    "read_at_utc": "2027-01-01T19:52:05+00:00",
+    "quote_age_at_read_s": 78846.4,
     "stale_after_minutes": 15,
     "usage": "Use mid as the gold price. Its age = brief time - quote_utc; if over 15 minutes, state the age. Fall back to a web spot price only if this file is stale (generated_utc more than 60 minutes old, or quote_utc more than 60 minutes old on a weekday market session) or the run failed (file missing or unreadable), and say which source the brief used."
   },
@@ -36,7 +36,7 @@
     "symbol_path": "Gold\\XAUUSD",
     "live_clock": {
       "tick_server_epoch": 1798761479,
-      "local_utc_epoch": 1798786356
+      "local_utc_epoch": 1798833123
     },
     "m5_bars": 567361,
     "m5_first": "2019-01-02 01:00:00",
@@ -17889,13 +17889,13 @@
     "note": "The ruler (scale_usd = the published expected range) is the walk-forward implied-vol range x the tier-1 release ratio; the calibrated 20-day E (E_usd) is a shadow, and the fallback when implied vol is unavailable, more than 3 US closes stale, or its history is short (scale_used / status).",
     "gvz_availability": {
       "cboe": {
-        "fetched_utc": "2027-01-01T06:52:35+00:00",
+        "fetched_utc": "2027-01-01T19:52:02+00:00",
         "latest_date": "2026-12-31",
         "latest_value": 28.37,
         "error": null
       },
       "fred": {
-        "fetched_utc": "2027-01-01T06:52:35+00:00",
+        "fetched_utc": "2027-01-01T19:52:03+00:00",
         "latest_date": "2026-12-30",
         "latest_value": 27.18,
         "error": null
@@ -18028,7 +18028,7 @@
     "run_type_this_run": "scheduled",
     "forecasts_appended_this_run": 0,
     "leans_appended_this_run": 0,
-    "outcomes_appended_this_run": 55,
+    "outcomes_appended_this_run": 0,
     "forecast_rows_total": 8547,
     "outcome_rows_total": 8547,
     "completed_sessions": 50,
@@ -18082,12 +18082,12 @@
   },
   "dollar": {
     "index": "MT5-built dollar index (ICE DXY formula on Vantage EURUSD, USDJPY, GBPUSD, USDCAD, USDSEK, USDCHF)",
-    "level": 107.475,
+    "level": 107.478,
     "as_of_date": "2026-12-31",
     "prior_close": 106.981,
     "prior_close_date": "2026-12-30",
-    "change": 0.494,
-    "change_pct": 0.462,
+    "change": 0.497,
+    "change_pct": 0.465,
     "relationship_250d": {
       "r2": 0.206,
       "t": -8.02,
@@ -18095,7 +18095,7 @@
       "to": "2026-12-29",
       "sign": "opposite"
     },
-    "line": "Dollar index 107.47, +0.49 (+0.46%) on the day. Over the last 250 days gold has tended to move the opposite way to the dollar, but loosely: the dollar accounts for about 21% of gold's day-to-day movement. Context only, not a guide to today's gold move.",
+    "line": "Dollar index 107.48, +0.50 (+0.46%) on the day. Over the last 250 days gold has tended to move the opposite way to the dollar, but loosely: the dollar accounts for about 21% of gold's day-to-day movement. Context only, not a guide to today's gold move.",
     "usage": "Publish the dollar index level and its change, and the relationship as context only. Never convert the dollar's move into a gold figure: no per-session dollar amount for gold (for example 'worth about $0.40 of gold'). The 250-day relationship is an average and does not apply to one session."
   },
   "brief_breaks": {
